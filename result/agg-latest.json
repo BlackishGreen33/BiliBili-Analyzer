@@ -1,2568 +1,2549 @@
 {
-  "time": 1796475991125,
-  "file": "2026-12-05T21-06-31+0800",
+  "time": 1796562145016,
+  "file": "2026-12-06T21-02-25+0800",
   "summary": {
-    "totalVideos": 634,
+    "totalVideos": 637,
     "totalUp": 582,
-    "totalViews": 554107656,
-    "totalLike": 32962779,
-    "totalCoin": 4932206,
-    "totalFavorite": 8068149,
-    "totalReply": 1195564,
-    "totalDanmaku": 1274798,
-    "avgEngagement": 0.10991274771341546
+    "totalViews": 548048960,
+    "totalLike": 32788029,
+    "totalCoin": 5215122,
+    "totalFavorite": 7843395,
+    "totalReply": 1192530,
+    "totalDanmaku": 1105727,
+    "avgEngagement": 0.1108153494169572
   },
   "channels": [
     {
       "firstChannel": "日常",
-      "count": 106,
-      "views": 96391971,
-      "avgViews": 909358,
-      "like": 6492615,
-      "coin": 527461,
-      "favorite": 1159696,
+      "count": 108,
+      "views": 98095215,
+      "avgViews": 908289,
+      "like": 6939195,
+      "coin": 528207,
+      "favorite": 1223460,
       "secondChannels": [
         {
           "secondChannel": "剧情演绎",
-          "count": 10,
-          "views": 13887752
+          "count": 12,
+          "views": 12004228
         },
         {
           "secondChannel": "AI影视",
-          "count": 7,
-          "views": 4573599
+          "count": 9,
+          "views": 6455306
         },
         {
           "secondChannel": "UP主小综艺",
-          "count": 6,
-          "views": 11877449
+          "count": 8,
+          "views": 17245036
         },
         {
-          "secondChannel": "美食探店",
-          "count": 6,
-          "views": 2414133
-        },
-        {
-          "secondChannel": "鬼畜综合",
+          "secondChannel": "社会观察",
           "count": 4,
-          "views": 2345339
+          "views": 2888759
         },
         {
-          "secondChannel": "综合资讯",
-          "count": 3,
-          "views": 2897920
+          "secondChannel": "语言类小剧场",
+          "count": 4,
+          "views": 7033780
         },
         {
           "secondChannel": "旅游记录",
+          "count": 4,
+          "views": 4394107
+        },
+        {
+          "secondChannel": "美食探店",
+          "count": 4,
+          "views": 3288148
+        },
+        {
+          "secondChannel": "随拍·综合",
+          "count": 4,
+          "views": 1036018
+        },
+        {
+          "secondChannel": "射击游戏",
           "count": 3,
-          "views": 3108155
+          "views": 1558559
         },
         {
           "secondChannel": "翻唱",
           "count": 3,
-          "views": 3942224
+          "views": 3596672
         },
         {
-          "secondChannel": "语言类小剧场",
+          "secondChannel": "鬼畜综合",
           "count": 3,
-          "views": 4755934
-        },
-        {
-          "secondChannel": "随拍·综合",
-          "count": 3,
-          "views": 938397
-        },
-        {
-          "secondChannel": "AI杂谈",
-          "count": 3,
-          "views": 1010402
-        },
-        {
-          "secondChannel": "动作竞技游戏",
-          "count": 3,
-          "views": 1032152
-        },
-        {
-          "secondChannel": "动物综合·二创",
-          "count": 3,
-          "views": 4598199
-        },
-        {
-          "secondChannel": "解压手工",
-          "count": 3,
-          "views": 2372475
-        },
-        {
-          "secondChannel": "休闲/小游戏",
-          "count": 3,
-          "views": 345547
-        },
-        {
-          "secondChannel": "社会资讯",
-          "count": 3,
-          "views": 7124323
-        },
-        {
-          "secondChannel": "野生动物·动物解说科普",
-          "count": 3,
-          "views": 2361792
+          "views": 2250171
         },
         {
           "secondChannel": "同人动画",
-          "count": 2,
-          "views": 1329314
+          "count": 3,
+          "views": 1857034
+        },
+        {
+          "secondChannel": "体育赛事",
+          "count": 3,
+          "views": 838656
         },
         {
           "secondChannel": "短剧短片",
           "count": 2,
-          "views": 2825667
+          "views": 1402773
         },
         {
-          "secondChannel": "社会观察",
+          "secondChannel": "应试教育",
           "count": 2,
-          "views": 2422198
+          "views": 1260422
+        },
+        {
+          "secondChannel": "休闲/小游戏",
+          "count": 2,
+          "views": 865545
+        },
+        {
+          "secondChannel": "MOBA游戏",
+          "count": 2,
+          "views": 551756
+        },
+        {
+          "secondChannel": "综合资讯",
+          "count": 2,
+          "views": 2923248
+        },
+        {
+          "secondChannel": "AI杂谈",
+          "count": 2,
+          "views": 592006
+        },
+        {
+          "secondChannel": "野生动物·动物解说科普",
+          "count": 2,
+          "views": 2677739
         },
         {
           "secondChannel": "美食制作",
           "count": 2,
-          "views": 1375409
+          "views": 1773917
         },
         {
-          "secondChannel": "美食记录",
+          "secondChannel": "动作竞技游戏",
           "count": 2,
-          "views": 761101
+          "views": 603395
         },
         {
-          "secondChannel": "其他游戏",
-          "count": 2,
-          "views": 2089390
-        },
-        {
-          "secondChannel": "音乐现场",
+          "secondChannel": "摄影摄像",
           "count": 1,
-          "views": 2732253
+          "views": 985412
         },
         {
-          "secondChannel": "狗",
+          "secondChannel": "科学科普",
           "count": 1,
-          "views": 580293
+          "views": 1726028
         },
         {
           "secondChannel": "人文历史",
           "count": 1,
-          "views": 289393
+          "views": 1063002
         },
         {
-          "secondChannel": "徒步",
+          "secondChannel": "音乐现场",
           "count": 1,
-          "views": 152187
+          "views": 3778680
         },
         {
-          "secondChannel": "户外探险",
+          "secondChannel": "时政解读",
           "count": 1,
-          "views": 299034
+          "views": 161872
         },
         {
-          "secondChannel": "动画配音",
+          "secondChannel": "鞋服穿搭",
           "count": 1,
-          "views": 1836657
-        },
-        {
-          "secondChannel": "体育赛事",
-          "count": 1,
-          "views": 452347
-        },
-        {
-          "secondChannel": "应试教育",
-          "count": 1,
-          "views": 412429
-        },
-        {
-          "secondChannel": "娱乐综合",
-          "count": 1,
-          "views": 453425
+          "views": 1114111
         },
         {
           "secondChannel": "影视解读",
           "count": 1,
-          "views": 552755
-        },
-        {
-          "secondChannel": "cosplay",
-          "count": 1,
-          "views": 79073
-        },
-        {
-          "secondChannel": "乐评盘点",
-          "count": 1,
-          "views": 1009400
-        },
-        {
-          "secondChannel": "其他vlog",
-          "count": 1,
-          "views": 129691
-        },
-        {
-          "secondChannel": "漫画·动态漫",
-          "count": 1,
-          "views": 471785
-        },
-        {
-          "secondChannel": "影视综合",
-          "count": 1,
-          "views": 664444
-        },
-        {
-          "secondChannel": "MOBA游戏",
-          "count": 1,
-          "views": 1958177
-        },
-        {
-          "secondChannel": "工程机械",
-          "count": 1,
-          "views": 310022
-        },
-        {
-          "secondChannel": "演奏",
-          "count": 1,
-          "views": 1362603
-        },
-        {
-          "secondChannel": "网文解读",
-          "count": 1,
-          "views": 414111
-        },
-        {
-          "secondChannel": "宅舞",
-          "count": 1,
-          "views": 224726
+          "views": 333654
         },
         {
           "secondChannel": "单人RPG游戏",
           "count": 1,
-          "views": 320259
+          "views": 180564
         },
         {
-          "secondChannel": "娱乐评论",
+          "secondChannel": "cosplay",
           "count": 1,
-          "views": 302479
+          "views": 51074
+        },
+        {
+          "secondChannel": "狗",
+          "count": 1,
+          "views": 1063664
+        },
+        {
+          "secondChannel": "徒步",
+          "count": 1,
+          "views": 611895
+        },
+        {
+          "secondChannel": "户外探险",
+          "count": 1,
+          "views": 619604
+        },
+        {
+          "secondChannel": "二次元线下",
+          "count": 1,
+          "views": 137356
+        },
+        {
+          "secondChannel": "工程机械",
+          "count": 1,
+          "views": 69444
+        },
+        {
+          "secondChannel": "露营",
+          "count": 1,
+          "views": 215910
+        },
+        {
+          "secondChannel": "篮球",
+          "count": 1,
+          "views": 481567
+        },
+        {
+          "secondChannel": "农村生活",
+          "count": 1,
+          "views": 153933
         },
         {
           "secondChannel": "非二次元绘画",
           "count": 1,
-          "views": 171470
+          "views": 252929
         },
         {
-          "secondChannel": "家庭关系",
+          "secondChannel": "动漫速读",
           "count": 1,
-          "views": 95693
+          "views": 141659
         },
         {
-          "secondChannel": "休闲玩乐",
+          "secondChannel": "娱乐综合",
           "count": 1,
-          "views": 728394
+          "views": 585806
+        },
+        {
+          "secondChannel": "动物综合·二创",
+          "count": 1,
+          "views": 3066361
+        },
+        {
+          "secondChannel": "宅舞",
+          "count": 1,
+          "views": 484605
+        },
+        {
+          "secondChannel": "其他vlog",
+          "count": 1,
+          "views": 198149
+        },
+        {
+          "secondChannel": "动画配音",
+          "count": 1,
+          "views": 2160395
+        },
+        {
+          "secondChannel": "骑行",
+          "count": 1,
+          "views": 107089
+        },
+        {
+          "secondChannel": "美食记录",
+          "count": 1,
+          "views": 1253177
         }
       ]
     },
     {
       "firstChannel": "单机游戏",
-      "count": 88,
-      "views": 60367078,
-      "avgViews": 685990,
-      "like": 3587221,
-      "coin": 944686,
-      "favorite": 1186987,
+      "count": 87,
+      "views": 69674329,
+      "avgViews": 800854,
+      "like": 3839239,
+      "coin": 979409,
+      "favorite": 1351045,
       "secondChannels": [
         {
           "secondChannel": "其他游戏",
-          "count": 28,
-          "views": 23903743
+          "count": 30,
+          "views": 31527905
         },
         {
           "secondChannel": "沙盒类",
-          "count": 23,
-          "views": 14243015
+          "count": 18,
+          "views": 11903953
         },
         {
           "secondChannel": "同人动画",
-          "count": 7,
-          "views": 3149750
+          "count": 10,
+          "views": 7519767
         },
         {
           "secondChannel": "单机主机类游戏",
-          "count": 5,
-          "views": 1815210
-        },
-        {
-          "secondChannel": "休闲/小游戏",
-          "count": 4,
-          "views": 5738717
+          "count": 6,
+          "views": 4763802
         },
         {
           "secondChannel": "AI影视",
           "count": 4,
-          "views": 1699986
+          "views": 2379683
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 3,
+          "views": 882917
         },
         {
           "secondChannel": "射击游戏",
-          "count": 4,
-          "views": 4822732
+          "count": 3,
+          "views": 2208166
+        },
+        {
+          "secondChannel": "休闲/小游戏",
+          "count": 2,
+          "views": 4411254
         },
         {
           "secondChannel": "MOBA游戏",
           "count": 2,
-          "views": 860154
+          "views": 948848
         },
         {
-          "secondChannel": "动漫评论",
-          "count": 2,
-          "views": 353013
-        },
-        {
-          "secondChannel": "单人RPG游戏",
-          "count": 2,
-          "views": 324799
-        },
-        {
-          "secondChannel": "随拍·综合",
+          "secondChannel": "MMORPG游戏",
           "count": 1,
-          "views": 606137
+          "views": 271142
         },
         {
-          "secondChannel": "工程机械",
+          "secondChannel": "科学科普",
           "count": 1,
-          "views": 448131
-        },
-        {
-          "secondChannel": "鬼畜综合",
-          "count": 1,
-          "views": 488169
-        },
-        {
-          "secondChannel": "AI杂谈",
-          "count": 1,
-          "views": 877169
+          "views": 175503
         },
         {
           "secondChannel": "体育赛事",
           "count": 1,
-          "views": 111820
+          "views": 284131
         },
         {
-          "secondChannel": "人文历史",
+          "secondChannel": "动作竞技游戏",
           "count": 1,
-          "views": 39247
+          "views": 165231
         },
         {
-          "secondChannel": "MV",
+          "secondChannel": "随拍·综合",
           "count": 1,
-          "views": 885286
+          "views": 811780
+        },
+        {
+          "secondChannel": "鬼畜综合",
+          "count": 1,
+          "views": 597024
+        },
+        {
+          "secondChannel": "工程机械",
+          "count": 1,
+          "views": 576332
+        },
+        {
+          "secondChannel": "体育竞速游戏",
+          "count": 1,
+          "views": 162585
+        },
+        {
+          "secondChannel": "漫画·动态漫",
+          "count": 1,
+          "views": 84306
         }
       ]
     },
     {
       "firstChannel": "手机游戏",
-      "count": 39,
-      "views": 19822289,
-      "avgViews": 508264,
-      "like": 1292394,
-      "coin": 179880,
-      "favorite": 281391,
+      "count": 49,
+      "views": 20928517,
+      "avgViews": 427113,
+      "like": 1277458,
+      "coin": 258145,
+      "favorite": 280605,
       "secondChannels": [
         {
           "secondChannel": "单人RPG游戏",
-          "count": 21,
-          "views": 11369933
-        },
-        {
-          "secondChannel": "动作竞技游戏",
-          "count": 6,
-          "views": 2174577
+          "count": 30,
+          "views": 14530333
         },
         {
           "secondChannel": "其他游戏",
-          "count": 3,
-          "views": 561793
+          "count": 5,
+          "views": 813138
         },
         {
-          "secondChannel": "同人动画",
-          "count": 3,
-          "views": 341932
+          "secondChannel": "动作竞技游戏",
+          "count": 4,
+          "views": 1354745
         },
         {
-          "secondChannel": "原创音乐",
+          "secondChannel": "MOBA游戏",
+          "count": 3,
+          "views": 1432495
+        },
+        {
+          "secondChannel": "沙盒类",
           "count": 2,
-          "views": 1074482
+          "views": 498016
         },
         {
           "secondChannel": "休闲/小游戏",
           "count": 2,
-          "views": 3593598
-        },
-        {
-          "secondChannel": "MOBA游戏",
-          "count": 1,
-          "views": 338217
-        },
-        {
-          "secondChannel": "沙盒类",
-          "count": 1,
-          "views": 367757
-        }
-      ]
-    },
-    {
-      "firstChannel": "搞笑",
-      "count": 27,
-      "views": 24455029,
-      "avgViews": 905742,
-      "like": 1658159,
-      "coin": 118542,
-      "favorite": 273321,
-      "secondChannels": [
-        {
-          "secondChannel": "剧情演绎",
-          "count": 7,
-          "views": 5877395
-        },
-        {
-          "secondChannel": "UP主小综艺",
-          "count": 5,
-          "views": 1586013
+          "views": 1896796
         },
         {
           "secondChannel": "同人动画",
-          "count": 4,
-          "views": 1782671
-        },
-        {
-          "secondChannel": "语言类小剧场",
-          "count": 2,
-          "views": 650365
-        },
-        {
-          "secondChannel": "亲子互动",
           "count": 1,
-          "views": 988638
-        },
-        {
-          "secondChannel": "仿妆cos",
-          "count": 1,
-          "views": 490386
-        },
-        {
-          "secondChannel": "农村生活",
-          "count": 1,
-          "views": 484577
-        },
-        {
-          "secondChannel": "影视综合",
-          "count": 1,
-          "views": 773269
-        },
-        {
-          "secondChannel": "动物综合·二创",
-          "count": 1,
-          "views": 492040
-        },
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 1207597
-        },
-        {
-          "secondChannel": "街头采访",
-          "count": 1,
-          "views": 748848
-        },
-        {
-          "secondChannel": "翻唱",
-          "count": 1,
-          "views": 8999228
+          "views": 38570
         },
         {
           "secondChannel": "女性向游戏",
           "count": 1,
-          "views": 374002
+          "views": 236570
+        },
+        {
+          "secondChannel": "跑步",
+          "count": 1,
+          "views": 127854
+        }
+      ]
+    },
+    {
+      "firstChannel": "网络游戏",
+      "count": 28,
+      "views": 31769480,
+      "avgViews": 1134624,
+      "like": 1306838,
+      "coin": 307307,
+      "favorite": 316271,
+      "secondChannels": [
+        {
+          "secondChannel": "射击游戏",
+          "count": 16,
+          "views": 11952026
+        },
+        {
+          "secondChannel": "其他游戏",
+          "count": 3,
+          "views": 16637335
+        },
+        {
+          "secondChannel": "MMORPG游戏",
+          "count": 2,
+          "views": 989025
+        },
+        {
+          "secondChannel": "影视剪辑",
+          "count": 1,
+          "views": 364605
+        },
+        {
+          "secondChannel": "休闲/小游戏",
+          "count": 1,
+          "views": 21103
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 1,
+          "views": 264528
+        },
+        {
+          "secondChannel": "科学科普",
+          "count": 1,
+          "views": 617336
+        },
+        {
+          "secondChannel": "剧情演绎",
+          "count": 1,
+          "views": 569069
+        },
+        {
+          "secondChannel": "回合制策略游戏",
+          "count": 1,
+          "views": 85169
+        },
+        {
+          "secondChannel": "MOBA游戏",
+          "count": 1,
+          "views": 269284
         }
       ]
     },
     {
       "firstChannel": "人文历史",
-      "count": 25,
-      "views": 15867741,
-      "avgViews": 634710,
-      "like": 729907,
-      "coin": 183514,
-      "favorite": 173758,
+      "count": 24,
+      "views": 23706819,
+      "avgViews": 987784,
+      "like": 1121547,
+      "coin": 292165,
+      "favorite": 257054,
       "secondChannels": [
         {
           "secondChannel": "人文历史",
-          "count": 11,
-          "views": 4406459
+          "count": 9,
+          "views": 6478079
         },
         {
           "secondChannel": "时政解读",
           "count": 4,
-          "views": 7017470
+          "views": 8213096
         },
         {
           "secondChannel": "社会观察",
           "count": 3,
-          "views": 3545667
+          "views": 4481237
         },
         {
           "secondChannel": "旅游记录",
           "count": 1,
-          "views": 51473
+          "views": 1569298
+        },
+        {
+          "secondChannel": "其他知识杂谈",
+          "count": 1,
+          "views": 1227900
         },
         {
           "secondChannel": "剧情演绎",
           "count": 1,
-          "views": 227072
+          "views": 198416
         },
         {
           "secondChannel": "影视解读",
           "count": 1,
-          "views": 28775
-        },
-        {
-          "secondChannel": "AI杂谈",
-          "count": 1,
-          "views": 92721
-        },
-        {
-          "secondChannel": "随拍·综合",
-          "count": 1,
-          "views": 257342
+          "views": 143274
         },
         {
           "secondChannel": "体育赛事",
           "count": 1,
-          "views": 59529
+          "views": 346318
         },
         {
-          "secondChannel": "女性向游戏",
+          "secondChannel": "心理杂谈",
           "count": 1,
-          "views": 181233
+          "views": 238664
+        },
+        {
+          "secondChannel": "SLG游戏",
+          "count": 1,
+          "views": 326915
+        },
+        {
+          "secondChannel": "随拍·综合",
+          "count": 1,
+          "views": 483622
+        }
+      ]
+    },
+    {
+      "firstChannel": "搞笑",
+      "count": 23,
+      "views": 17806155,
+      "avgViews": 774181,
+      "like": 1280405,
+      "coin": 81458,
+      "favorite": 214715,
+      "secondChannels": [
+        {
+          "secondChannel": "剧情演绎",
+          "count": 5,
+          "views": 6322686
+        },
+        {
+          "secondChannel": "UP主小综艺",
+          "count": 3,
+          "views": 3178894
+        },
+        {
+          "secondChannel": "同人动画",
+          "count": 3,
+          "views": 834651
+        },
+        {
+          "secondChannel": "AI影视",
+          "count": 3,
+          "views": 2651928
+        },
+        {
+          "secondChannel": "原创音乐",
+          "count": 1,
+          "views": 1033118
+        },
+        {
+          "secondChannel": "社会观察",
+          "count": 1,
+          "views": 172519
+        },
+        {
+          "secondChannel": "亲子互动",
+          "count": 1,
+          "views": 1162364
+        },
+        {
+          "secondChannel": "影视reaction",
+          "count": 1,
+          "views": 101517
+        },
+        {
+          "secondChannel": "MOBA游戏",
+          "count": 1,
+          "views": 138097
+        },
+        {
+          "secondChannel": "语言类小剧场",
+          "count": 1,
+          "views": 625889
+        },
+        {
+          "secondChannel": "随拍·综合",
+          "count": 1,
+          "views": 32335
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 1,
+          "views": 414588
+        },
+        {
+          "secondChannel": "乐评盘点",
+          "count": 1,
+          "views": 1137569
         }
       ]
     },
     {
       "firstChannel": "影视杂谈",
       "count": 22,
-      "views": 19120739,
-      "avgViews": 869125,
-      "like": 590314,
-      "coin": 105930,
-      "favorite": 169614,
+      "views": 20174692,
+      "avgViews": 917031,
+      "like": 555086,
+      "coin": 125831,
+      "favorite": 170990,
       "secondChannels": [
         {
           "secondChannel": "影视解读",
-          "count": 11,
-          "views": 8140248
+          "count": 10,
+          "views": 5703328
+        },
+        {
+          "secondChannel": "娱乐reaction",
+          "count": 2,
+          "views": 960932
+        },
+        {
+          "secondChannel": "赶海捕鱼",
+          "count": 2,
+          "views": 3244826
         },
         {
           "secondChannel": "动漫评论",
           "count": 2,
-          "views": 1329505
+          "views": 1824933
         },
         {
-          "secondChannel": "单人RPG游戏",
+          "secondChannel": "社会观察",
           "count": 2,
-          "views": 636678
-        },
-        {
-          "secondChannel": "娱乐reaction",
-          "count": 1,
-          "views": 190586
-        },
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 3400998
+          "views": 1256061
         },
         {
           "secondChannel": "娱乐评论",
           "count": 1,
-          "views": 95478
+          "views": 403804
         },
         {
-          "secondChannel": "赶海捕鱼",
+          "secondChannel": "AI影视",
           "count": 1,
-          "views": 2871991
+          "views": 5405612
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 1,
+          "views": 494968
         },
         {
           "secondChannel": "其他手工",
           "count": 1,
-          "views": 780238
-        },
-        {
-          "secondChannel": "社会观察",
-          "count": 1,
-          "views": 555949
-        },
+          "views": 880228
+        }
+      ]
+    },
+    {
+      "firstChannel": "科学科普",
+      "count": 15,
+      "views": 11380420,
+      "avgViews": 758695,
+      "like": 610382,
+      "coin": 57431,
+      "favorite": 114029,
+      "secondChannels": [
         {
           "secondChannel": "科学科普",
+          "count": 3,
+          "views": 4567555
+        },
+        {
+          "secondChannel": "美食综合",
+          "count": 2,
+          "views": 927134
+        },
+        {
+          "secondChannel": "人文历史",
+          "count": 2,
+          "views": 893228
+        },
+        {
+          "secondChannel": "生活技能",
           "count": 1,
-          "views": 1119068
+          "views": 949938
+        },
+        {
+          "secondChannel": "手机",
+          "count": 1,
+          "views": 534586
+        },
+        {
+          "secondChannel": "单机主机类游戏",
+          "count": 1,
+          "views": 1442442
+        },
+        {
+          "secondChannel": "随拍·综合",
+          "count": 1,
+          "views": 573706
+        },
+        {
+          "secondChannel": "猫",
+          "count": 1,
+          "views": 273399
+        },
+        {
+          "secondChannel": "两性知识",
+          "count": 1,
+          "views": 908198
+        },
+        {
+          "secondChannel": "自我成长",
+          "count": 1,
+          "views": 148085
+        },
+        {
+          "secondChannel": "健身科普",
+          "count": 1,
+          "views": 162149
+        }
+      ]
+    },
+    {
+      "firstChannel": "小剧场",
+      "count": 14,
+      "views": 15937347,
+      "avgViews": 1138382,
+      "like": 824042,
+      "coin": 105166,
+      "favorite": 184026,
+      "secondChannels": [
+        {
+          "secondChannel": "AI影视",
+          "count": 4,
+          "views": 1877548
+        },
+        {
+          "secondChannel": "鬼畜综合",
+          "count": 2,
+          "views": 5100825
+        },
+        {
+          "secondChannel": "剧情演绎",
+          "count": 2,
+          "views": 407394
+        },
+        {
+          "secondChannel": "单机主机类游戏",
+          "count": 1,
+          "views": 2732833
+        },
+        {
+          "secondChannel": "音乐现场",
+          "count": 1,
+          "views": 1857525
+        },
+        {
+          "secondChannel": "摄影摄像",
+          "count": 1,
+          "views": 3173557
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 1,
+          "views": 431895
+        },
+        {
+          "secondChannel": "短剧短片",
+          "count": 1,
+          "views": 259749
+        },
+        {
+          "secondChannel": "健康科普",
+          "count": 1,
+          "views": 96021
         }
       ]
     },
     {
       "firstChannel": "影视剪辑",
-      "count": 21,
-      "views": 23106659,
-      "avgViews": 1100317,
-      "like": 1187989,
-      "coin": 108198,
-      "favorite": 436615,
+      "count": 14,
+      "views": 11960242,
+      "avgViews": 854303,
+      "like": 593660,
+      "coin": 68902,
+      "favorite": 157250,
       "secondChannels": [
         {
           "secondChannel": "AI影视",
-          "count": 6,
-          "views": 9764504
+          "count": 4,
+          "views": 2608545
         },
         {
           "secondChannel": "动漫剪辑",
           "count": 2,
-          "views": 2555111
+          "views": 3158477
         },
         {
-          "secondChannel": "其他游戏",
+          "secondChannel": "动漫评论",
           "count": 2,
-          "views": 1239886
+          "views": 346153
         },
         {
-          "secondChannel": "鬼畜综合",
+          "secondChannel": "休闲/小游戏",
           "count": 2,
-          "views": 1097178
+          "views": 1387933
         },
         {
           "secondChannel": "单机主机类游戏",
           "count": 1,
-          "views": 865759
-        },
-        {
-          "secondChannel": "影视剪辑",
-          "count": 1,
-          "views": 775817
-        },
-        {
-          "secondChannel": "休闲/小游戏",
-          "count": 1,
-          "views": 572648
-        },
-        {
-          "secondChannel": "设计艺术",
-          "count": 1,
-          "views": 618408
-        },
-        {
-          "secondChannel": "射击游戏",
-          "count": 1,
-          "views": 3279653
-        },
-        {
-          "secondChannel": "婚嫁",
-          "count": 1,
-          "views": 1596333
-        },
-        {
-          "secondChannel": "影视正片搬运",
-          "count": 1,
-          "views": 99568
-        },
-        {
-          "secondChannel": "短剧短片",
-          "count": 1,
-          "views": 135746
-        },
-        {
-          "secondChannel": "传统手工艺",
-          "count": 1,
-          "views": 506048
-        }
-      ]
-    },
-    {
-      "firstChannel": "网络游戏",
-      "count": 18,
-      "views": 24179484,
-      "avgViews": 1343305,
-      "like": 891115,
-      "coin": 310655,
-      "favorite": 227319,
-      "secondChannels": [
-        {
-          "secondChannel": "射击游戏",
-          "count": 11,
-          "views": 8829462
-        },
-        {
-          "secondChannel": "其他游戏",
-          "count": 3,
-          "views": 13909735
-        },
-        {
-          "secondChannel": "MOBA游戏",
-          "count": 2,
-          "views": 1097011
+          "views": 2161255
         },
         {
           "secondChannel": "单人RPG游戏",
           "count": 1,
-          "views": 92087
+          "views": 88488
         },
         {
-          "secondChannel": "回合制策略游戏",
+          "secondChannel": "影视正片搬运",
           "count": 1,
-          "views": 251189
+          "views": 158325
+        },
+        {
+          "secondChannel": "婚嫁",
+          "count": 1,
+          "views": 2051066
         }
       ]
     },
     {
       "firstChannel": "同人·手书",
-      "count": 17,
-      "views": 8270050,
-      "avgViews": 486474,
-      "like": 698437,
-      "coin": 141425,
-      "favorite": 203980,
+      "count": 14,
+      "views": 9324340,
+      "avgViews": 666024,
+      "like": 666705,
+      "coin": 45085,
+      "favorite": 133935,
       "secondChannels": [
         {
           "secondChannel": "同人动画",
-          "count": 12,
-          "views": 6513002
+          "count": 9,
+          "views": 7698985
+        },
+        {
+          "secondChannel": "模玩周边",
+          "count": 1,
+          "views": 390794
+        },
+        {
+          "secondChannel": "其他游戏",
+          "count": 1,
+          "views": 157591
         },
         {
           "secondChannel": "单人RPG游戏",
           "count": 1,
-          "views": 453398
+          "views": 658048
         },
         {
-          "secondChannel": "漫画·动态漫",
+          "secondChannel": "原创音乐",
           "count": 1,
-          "views": 930020
-        },
-        {
-          "secondChannel": "AI杂谈",
-          "count": 1,
-          "views": 200031
-        },
-        {
-          "secondChannel": "二次元绘画",
-          "count": 1,
-          "views": 37807
-        },
-        {
-          "secondChannel": "动漫剪辑",
-          "count": 1,
-          "views": 135792
-        }
-      ]
-    },
-    {
-      "firstChannel": "综合",
-      "count": 17,
-      "views": 9123337,
-      "avgViews": 536667,
-      "like": 736663,
-      "coin": 59259,
-      "favorite": 207048,
-      "secondChannels": [
-        {
-          "secondChannel": "同人动画",
-          "count": 6,
-          "views": 2305661
-        },
-        {
-          "secondChannel": "翻唱",
-          "count": 2,
-          "views": 261460
+          "views": 230588
         },
         {
           "secondChannel": "动画配音",
           "count": 1,
-          "views": 495568
-        },
-        {
-          "secondChannel": "自我成长",
-          "count": 1,
-          "views": 150154
-        },
-        {
-          "secondChannel": "单人RPG游戏",
-          "count": 1,
-          "views": 1508383
-        },
-        {
-          "secondChannel": "二次元其他",
-          "count": 1,
-          "views": 1526897
-        },
-        {
-          "secondChannel": "其他游戏",
-          "count": 1,
-          "views": 295777
-        },
-        {
-          "secondChannel": "AI杂谈",
-          "count": 1,
-          "views": 176582
-        },
-        {
-          "secondChannel": "动漫评论",
-          "count": 1,
-          "views": 1838096
-        },
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 346582
-        },
-        {
-          "secondChannel": "动漫剪辑",
-          "count": 1,
-          "views": 218177
-        }
-      ]
-    },
-    {
-      "firstChannel": "数码",
-      "count": 15,
-      "views": 12244832,
-      "avgViews": 816322,
-      "like": 490634,
-      "coin": 98403,
-      "favorite": 108109,
-      "secondChannels": [
-        {
-          "secondChannel": "电脑",
-          "count": 7,
-          "views": 3489298
-        },
-        {
-          "secondChannel": "科技数码综合",
-          "count": 2,
-          "views": 1140308
-        },
-        {
-          "secondChannel": "人文历史",
-          "count": 1,
-          "views": 1845983
-        },
-        {
-          "secondChannel": "手机",
-          "count": 1,
-          "views": 255299
-        },
-        {
-          "secondChannel": "其他游戏",
-          "count": 1,
-          "views": 357338
-        },
-        {
-          "secondChannel": "家用电器",
-          "count": 1,
-          "views": 106978
-        },
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 3658220
-        },
-        {
-          "secondChannel": "摄影摄像",
-          "count": 1,
-          "views": 1391408
+          "views": 188334
         }
       ]
     },
     {
       "firstChannel": "社科·法律·心理",
       "count": 13,
-      "views": 6737089,
-      "avgViews": 518238,
-      "like": 439042,
-      "coin": 28241,
-      "favorite": 99022,
+      "views": 7560620,
+      "avgViews": 581586,
+      "like": 409432,
+      "coin": 36387,
+      "favorite": 86968,
       "secondChannels": [
         {
-          "secondChannel": "时政解读",
-          "count": 3,
-          "views": 953041
-        },
-        {
-          "secondChannel": "海外资讯",
-          "count": 2,
-          "views": 1347545
-        },
-        {
           "secondChannel": "社会观察",
+          "count": 3,
+          "views": 1064074
+        },
+        {
+          "secondChannel": "社会资讯",
           "count": 2,
-          "views": 733845
-        },
-        {
-          "secondChannel": "其他知识杂谈",
-          "count": 2,
-          "views": 1566857
-        },
-        {
-          "secondChannel": "AI学习",
-          "count": 1,
-          "views": 261568
-        },
-        {
-          "secondChannel": "科学科普",
-          "count": 1,
-          "views": 1243958
+          "views": 215468
         },
         {
           "secondChannel": "时政资讯",
           "count": 1,
-          "views": 234428
+          "views": 604832
+        },
+        {
+          "secondChannel": "时政解读",
+          "count": 1,
+          "views": 761203
+        },
+        {
+          "secondChannel": "科学科普",
+          "count": 1,
+          "views": 1476990
+        },
+        {
+          "secondChannel": "商业财经",
+          "count": 1,
+          "views": 47824
+        },
+        {
+          "secondChannel": "海外资讯",
+          "count": 1,
+          "views": 904955
+        },
+        {
+          "secondChannel": "其他知识杂谈",
+          "count": 1,
+          "views": 1516107
         },
         {
           "secondChannel": "娱乐评论",
           "count": 1,
-          "views": 395847
-        }
-      ]
-    },
-    {
-      "firstChannel": "科学科普",
-      "count": 12,
-      "views": 14231952,
-      "avgViews": 1185996,
-      "like": 586449,
-      "coin": 56403,
-      "favorite": 181832,
-      "secondChannels": [
-        {
-          "secondChannel": "科学科普",
-          "count": 5,
-          "views": 8058009
+          "views": 498542
         },
         {
-          "secondChannel": "人文历史",
-          "count": 2,
-          "views": 1294833
-        },
-        {
-          "secondChannel": "两性知识",
+          "secondChannel": "AI学习",
           "count": 1,
-          "views": 772179
-        },
-        {
-          "secondChannel": "动物综合·二创",
-          "count": 1,
-          "views": 3054492
-        },
-        {
-          "secondChannel": "美食综合",
-          "count": 1,
-          "views": 253212
-        },
-        {
-          "secondChannel": "健身科普",
-          "count": 1,
-          "views": 44177
-        },
-        {
-          "secondChannel": "社会观察",
-          "count": 1,
-          "views": 755050
+          "views": 470625
         }
       ]
     },
     {
       "firstChannel": "出行",
-      "count": 11,
-      "views": 9992802,
-      "avgViews": 908437,
-      "like": 323236,
-      "coin": 49998,
-      "favorite": 121094,
+      "count": 12,
+      "views": 6905711,
+      "avgViews": 575476,
+      "like": 487445,
+      "coin": 85857,
+      "favorite": 138570,
       "secondChannels": [
         {
           "secondChannel": "旅游记录",
           "count": 8,
-          "views": 7864692
-        },
-        {
-          "secondChannel": "女性向游戏",
-          "count": 1,
-          "views": 1011627
-        },
-        {
-          "secondChannel": "美食记录",
-          "count": 1,
-          "views": 900483
+          "views": 5740898
         },
         {
           "secondChannel": "野生动物·动物解说科普",
           "count": 1,
-          "views": 216000
+          "views": 657652
+        },
+        {
+          "secondChannel": "二次元线下",
+          "count": 1,
+          "views": 205778
+        },
+        {
+          "secondChannel": "公共交通",
+          "count": 1,
+          "views": 287705
+        },
+        {
+          "secondChannel": "娱乐综艺正片",
+          "count": 1,
+          "views": 13678
         }
       ]
     },
     {
-      "firstChannel": "小剧场",
-      "count": 10,
-      "views": 10379251,
-      "avgViews": 1037925,
-      "like": 536485,
-      "coin": 79110,
-      "favorite": 122326,
+      "firstChannel": "校园学习",
+      "count": 12,
+      "views": 6770661,
+      "avgViews": 564222,
+      "like": 628533,
+      "coin": 297798,
+      "favorite": 283839,
       "secondChannels": [
         {
-          "secondChannel": "AI影视",
-          "count": 3,
-          "views": 901911
-        },
-        {
-          "secondChannel": "单人RPG游戏",
-          "count": 2,
-          "views": 1108066
-        },
-        {
-          "secondChannel": "音乐现场",
-          "count": 1,
-          "views": 1226493
-        },
-        {
-          "secondChannel": "鬼畜综合",
-          "count": 1,
-          "views": 4134821
-        },
-        {
-          "secondChannel": "摄影摄像",
-          "count": 1,
-          "views": 2746535
-        },
-        {
-          "secondChannel": "剧情演绎",
-          "count": 1,
-          "views": 123108
-        },
-        {
-          "secondChannel": "短剧短片",
-          "count": 1,
-          "views": 138317
-        }
-      ]
-    },
-    {
-      "firstChannel": "绘画",
-      "count": 9,
-      "views": 5252041,
-      "avgViews": 583560,
-      "like": 477947,
-      "coin": 99916,
-      "favorite": 89562,
-      "secondChannels": [
-        {
-          "secondChannel": "非二次元绘画",
-          "count": 2,
-          "views": 297282
-        },
-        {
-          "secondChannel": "二次元绘画",
-          "count": 2,
-          "views": 625137
-        },
-        {
-          "secondChannel": "随拍·综合",
-          "count": 1,
-          "views": 1916967
-        },
-        {
-          "secondChannel": "休闲/小游戏",
-          "count": 1,
-          "views": 61985
-        },
-        {
-          "secondChannel": "漫画·动态漫",
-          "count": 1,
-          "views": 893821
-        },
-        {
-          "secondChannel": "其他vlog",
-          "count": 1,
-          "views": 1057698
+          "secondChannel": "应试教育",
+          "count": 9,
+          "views": 5928698
         },
         {
           "secondChannel": "AI杂谈",
           "count": 1,
-          "views": 399151
+          "views": 338516
+        },
+        {
+          "secondChannel": "其他游戏",
+          "count": 1,
+          "views": 131520
+        },
+        {
+          "secondChannel": "亲子教育",
+          "count": 1,
+          "views": 371927
         }
       ]
     },
     {
       "firstChannel": "美食侦探",
-      "count": 9,
-      "views": 10698058,
-      "avgViews": 1188673,
-      "like": 421239,
-      "coin": 28505,
-      "favorite": 94295,
+      "count": 11,
+      "views": 5358041,
+      "avgViews": 487095,
+      "like": 317707,
+      "coin": 56905,
+      "favorite": 48932,
       "secondChannels": [
         {
           "secondChannel": "美食探店",
-          "count": 8,
-          "views": 9604416
+          "count": 9,
+          "views": 5177419
         },
         {
-          "secondChannel": "亲子综合",
+          "secondChannel": "旅游记录",
           "count": 1,
-          "views": 1093642
+          "views": 154364
+        },
+        {
+          "secondChannel": "美食综合",
+          "count": 1,
+          "views": 26258
         }
       ]
     },
     {
-      "firstChannel": "MAD·AMV",
-      "count": 8,
-      "views": 5378223,
-      "avgViews": 672278,
-      "like": 545482,
-      "coin": 74847,
-      "favorite": 209734,
+      "firstChannel": "综合",
+      "count": 11,
+      "views": 4843390,
+      "avgViews": 440308,
+      "like": 461469,
+      "coin": 36029,
+      "favorite": 116471,
       "secondChannels": [
-        {
-          "secondChannel": "动漫剪辑",
-          "count": 2,
-          "views": 1025020
-        },
         {
           "secondChannel": "同人动画",
           "count": 2,
-          "views": 2057573
+          "views": 694385
         },
         {
-          "secondChannel": "AI音乐",
+          "secondChannel": "自我成长",
           "count": 1,
-          "views": 861990
+          "views": 562777
+        },
+        {
+          "secondChannel": "旅游记录",
+          "count": 1,
+          "views": 67042
+        },
+        {
+          "secondChannel": "动画配音",
+          "count": 1,
+          "views": 762717
         },
         {
           "secondChannel": "AI影视",
           "count": 1,
-          "views": 832761
+          "views": 286092
         },
         {
-          "secondChannel": "动漫速读",
+          "secondChannel": "动漫剪辑",
           "count": 1,
-          "views": 105165
+          "views": 127088
         },
         {
-          "secondChannel": "鬼畜综合",
+          "secondChannel": "AI杂谈",
           "count": 1,
-          "views": 495714
+          "views": 356428
+        },
+        {
+          "secondChannel": "原创音乐",
+          "count": 1,
+          "views": 43139
+        },
+        {
+          "secondChannel": "单人RPG游戏",
+          "count": 1,
+          "views": 1684741
+        },
+        {
+          "secondChannel": "翻唱",
+          "count": 1,
+          "views": 258981
         }
       ]
     },
     {
-      "firstChannel": "乐评盘点",
-      "count": 8,
-      "views": 8227823,
-      "avgViews": 1028478,
-      "like": 338311,
-      "coin": 30862,
-      "favorite": 216187,
+      "firstChannel": "数码",
+      "count": 10,
+      "views": 11794600,
+      "avgViews": 1179460,
+      "like": 512302,
+      "coin": 91878,
+      "favorite": 105271,
       "secondChannels": [
         {
-          "secondChannel": "乐评盘点",
-          "count": 5,
-          "views": 3741081
+          "secondChannel": "电脑",
+          "count": 4,
+          "views": 3509828
         },
         {
-          "secondChannel": "电台·歌单",
-          "count": 3,
-          "views": 4486742
+          "secondChannel": "剧情演绎",
+          "count": 1,
+          "views": 3871231
+        },
+        {
+          "secondChannel": "人文历史",
+          "count": 1,
+          "views": 2829891
+        },
+        {
+          "secondChannel": "手机",
+          "count": 1,
+          "views": 426275
+        },
+        {
+          "secondChannel": "科技数码综合",
+          "count": 1,
+          "views": 532393
+        },
+        {
+          "secondChannel": "其他游戏",
+          "count": 1,
+          "views": 494899
+        },
+        {
+          "secondChannel": "AI杂谈",
+          "count": 1,
+          "views": 130083
+        }
+      ]
+    },
+    {
+      "firstChannel": "手工",
+      "count": 9,
+      "views": 16780118,
+      "avgViews": 1864458,
+      "like": 731763,
+      "coin": 30624,
+      "favorite": 106284,
+      "secondChannels": [
+        {
+          "secondChannel": "解压手工",
+          "count": 4,
+          "views": 3808698
+        },
+        {
+          "secondChannel": "演奏",
+          "count": 1,
+          "views": 4115893
+        },
+        {
+          "secondChannel": "潮玩玩具",
+          "count": 1,
+          "views": 4260178
+        },
+        {
+          "secondChannel": "非二次元绘画",
+          "count": 1,
+          "views": 83240
+        },
+        {
+          "secondChannel": "传统手工艺",
+          "count": 1,
+          "views": 228544
+        },
+        {
+          "secondChannel": "休闲玩乐",
+          "count": 1,
+          "views": 4283565
+        }
+      ]
+    },
+    {
+      "firstChannel": "动漫杂谈",
+      "count": 8,
+      "views": 5622543,
+      "avgViews": 702818,
+      "like": 251036,
+      "coin": 52909,
+      "favorite": 92778,
+      "secondChannels": [
+        {
+          "secondChannel": "动漫评论",
+          "count": 6,
+          "views": 4578484
+        },
+        {
+          "secondChannel": "二次元其他",
+          "count": 1,
+          "views": 822179
+        },
+        {
+          "secondChannel": "AI音乐",
+          "count": 1,
+          "views": 221880
         }
       ]
     },
     {
       "firstChannel": "电子竞技",
       "count": 8,
-      "views": 6752696,
-      "avgViews": 844087,
-      "like": 375845,
-      "coin": 29732,
-      "favorite": 48565,
+      "views": 2725404,
+      "avgViews": 340676,
+      "like": 116940,
+      "coin": 11722,
+      "favorite": 32220,
       "secondChannels": [
         {
           "secondChannel": "射击游戏",
-          "count": 3,
-          "views": 2352461
+          "count": 4,
+          "views": 2038866
         },
         {
           "secondChannel": "MOBA游戏",
           "count": 3,
-          "views": 3107458
-        },
-        {
-          "secondChannel": "人文历史",
-          "count": 1,
-          "views": 689094
-        },
-        {
-          "secondChannel": "随拍·综合",
-          "count": 1,
-          "views": 603683
-        }
-      ]
-    },
-    {
-      "firstChannel": "动漫杂谈",
-      "count": 7,
-      "views": 1809175,
-      "avgViews": 258454,
-      "like": 141500,
-      "coin": 24397,
-      "favorite": 40560,
-      "secondChannels": [
-        {
-          "secondChannel": "动漫评论",
-          "count": 3,
-          "views": 1141489
-        },
-        {
-          "secondChannel": "二次元其他",
-          "count": 1,
-          "views": 206219
-        },
-        {
-          "secondChannel": "AI音乐",
-          "count": 1,
-          "views": 89789
-        },
-        {
-          "secondChannel": "单人RPG游戏",
-          "count": 1,
-          "views": 196461
-        },
-        {
-          "secondChannel": "动漫速读",
-          "count": 1,
-          "views": 175217
-        }
-      ]
-    },
-    {
-      "firstChannel": "鬼畜剧场",
-      "count": 7,
-      "views": 12284169,
-      "avgViews": 1754881,
-      "like": 895786,
-      "coin": 143322,
-      "favorite": 168333,
-      "secondChannels": [
-        {
-          "secondChannel": "鬼畜综合",
-          "count": 7,
-          "views": 12284169
-        }
-      ]
-    },
-    {
-      "firstChannel": "手工",
-      "count": 7,
-      "views": 14600163,
-      "avgViews": 2085738,
-      "like": 670031,
-      "coin": 24317,
-      "favorite": 95957,
-      "secondChannels": [
-        {
-          "secondChannel": "解压手工",
-          "count": 3,
-          "views": 3421429
-        },
-        {
-          "secondChannel": "演奏",
-          "count": 1,
-          "views": 3452929
-        },
-        {
-          "secondChannel": "潮玩玩具",
-          "count": 1,
-          "views": 3439114
-        },
-        {
-          "secondChannel": "轻手作",
-          "count": 1,
-          "views": 254706
-        },
-        {
-          "secondChannel": "休闲玩乐",
-          "count": 1,
-          "views": 4031985
-        }
-      ]
-    },
-    {
-      "firstChannel": "校园学习",
-      "count": 7,
-      "views": 4347991,
-      "avgViews": 621142,
-      "like": 422736,
-      "coin": 242099,
-      "favorite": 200310,
-      "secondChannels": [
-        {
-          "secondChannel": "应试教育",
-          "count": 6,
-          "views": 4276693
+          "views": 654879
         },
         {
           "secondChannel": "其他游戏",
           "count": 1,
-          "views": 71298
+          "views": 31659
         }
       ]
     },
     {
-      "firstChannel": "娱乐杂谈",
-      "count": 6,
-      "views": 3875063,
-      "avgViews": 645844,
-      "like": 221390,
-      "coin": 66332,
-      "favorite": 30585,
+      "firstChannel": "绘画",
+      "count": 7,
+      "views": 4950526,
+      "avgViews": 707218,
+      "like": 526232,
+      "coin": 144758,
+      "favorite": 121024,
       "secondChannels": [
         {
-          "secondChannel": "娱乐评论",
-          "count": 4,
-          "views": 2045782
+          "secondChannel": "非二次元绘画",
+          "count": 3,
+          "views": 2209186
         },
         {
-          "secondChannel": "随拍·综合",
-          "count": 1,
-          "views": 1495847
+          "secondChannel": "二次元绘画",
+          "count": 2,
+          "views": 1627481
         },
         {
-          "secondChannel": "AI杂谈",
+          "secondChannel": "休闲/小游戏",
           "count": 1,
-          "views": 333434
+          "views": 117985
+        },
+        {
+          "secondChannel": "漫画·动态漫",
+          "count": 1,
+          "views": 995874
         }
       ]
     },
     {
       "firstChannel": "美食记录",
-      "count": 6,
-      "views": 6083976,
-      "avgViews": 1013996,
-      "like": 598642,
-      "coin": 37640,
-      "favorite": 115731,
+      "count": 7,
+      "views": 8532476,
+      "avgViews": 1218925,
+      "like": 633571,
+      "coin": 32706,
+      "favorite": 101967,
       "secondChannels": [
+        {
+          "secondChannel": "美食记录",
+          "count": 4,
+          "views": 4029698
+        },
         {
           "secondChannel": "美食制作",
           "count": 3,
-          "views": 5035914
-        },
-        {
-          "secondChannel": "美食记录",
-          "count": 3,
-          "views": 1048062
+          "views": 4502778
         }
       ]
     },
     {
-      "firstChannel": "科工机械",
-      "count": 6,
-      "views": 8184627,
-      "avgViews": 1364105,
-      "like": 257885,
-      "coin": 8992,
-      "favorite": 38664,
+      "firstChannel": "美食制作",
+      "count": 7,
+      "views": 8204026,
+      "avgViews": 1172004,
+      "like": 540740,
+      "coin": 36719,
+      "favorite": 61435,
       "secondChannels": [
         {
-          "secondChannel": "科学科普",
+          "secondChannel": "美食记录",
           "count": 3,
-          "views": 7549738
+          "views": 2710788
         },
         {
-          "secondChannel": "工程机械",
-          "count": 1,
-          "views": 53567
+          "secondChannel": "美食制作",
+          "count": 3,
+          "views": 4493516
         },
         {
-          "secondChannel": "时政资讯",
+          "secondChannel": "传统手工艺",
           "count": 1,
-          "views": 523398
+          "views": 999722
+        }
+      ]
+    },
+    {
+      "firstChannel": "音乐综合",
+      "count": 6,
+      "views": 5528376,
+      "avgViews": 921396,
+      "like": 286539,
+      "coin": 30592,
+      "favorite": 129101,
+      "secondChannels": [
+        {
+          "secondChannel": "电台·歌单",
+          "count": 2,
+          "views": 1290432
         },
         {
-          "secondChannel": "综合资讯",
+          "secondChannel": "人文历史",
           "count": 1,
-          "views": 57924
+          "views": 713679
+        },
+        {
+          "secondChannel": "AI杂谈",
+          "count": 1,
+          "views": 77996
+        },
+        {
+          "secondChannel": "原创音乐",
+          "count": 1,
+          "views": 761253
+        },
+        {
+          "secondChannel": "乐评盘点",
+          "count": 1,
+          "views": 2685016
         }
       ]
     },
     {
       "firstChannel": "汽车生活",
-      "count": 5,
-      "views": 1666814,
-      "avgViews": 333363,
-      "like": 118974,
-      "coin": 17994,
-      "favorite": 17040,
+      "count": 6,
+      "views": 2536839,
+      "avgViews": 422807,
+      "like": 163749,
+      "coin": 22504,
+      "favorite": 26445,
       "secondChannels": [
         {
           "secondChannel": "汽车生活",
-          "count": 2,
-          "views": 922011
-        },
-        {
-          "secondChannel": "汽车技术",
-          "count": 1,
-          "views": 392780
-        },
-        {
-          "secondChannel": "cosplay",
-          "count": 1,
-          "views": 128517
+          "count": 3,
+          "views": 1561994
         },
         {
           "secondChannel": "汽车文化",
           "count": 1,
-          "views": 223506
+          "views": 282017
+        },
+        {
+          "secondChannel": "汽车测评",
+          "count": 1,
+          "views": 361929
+        },
+        {
+          "secondChannel": "cosplay",
+          "count": 1,
+          "views": 330899
         }
       ]
     },
     {
-      "firstChannel": "计算机技术",
-      "count": 5,
-      "views": 1835204,
-      "avgViews": 367041,
-      "like": 126421,
-      "coin": 12987,
-      "favorite": 33661,
+      "firstChannel": "鬼畜剧场",
+      "count": 6,
+      "views": 9792356,
+      "avgViews": 1632059,
+      "like": 792652,
+      "coin": 146038,
+      "favorite": 157082,
       "secondChannels": [
         {
-          "secondChannel": "AI杂谈",
-          "count": 3,
-          "views": 1037148
+          "secondChannel": "鬼畜综合",
+          "count": 6,
+          "views": 9792356
+        }
+      ]
+    },
+    {
+      "firstChannel": "MAD·AMV",
+      "count": 5,
+      "views": 4257544,
+      "avgViews": 851509,
+      "like": 376236,
+      "coin": 78877,
+      "favorite": 153729,
+      "secondChannels": [
+        {
+          "secondChannel": "动漫速读",
+          "count": 1,
+          "views": 515791
         },
         {
-          "secondChannel": "应试教育",
+          "secondChannel": "AI影视",
           "count": 1,
-          "views": 410099
+          "views": 1316705
         },
         {
-          "secondChannel": "电脑",
+          "secondChannel": "AI音乐",
           "count": 1,
-          "views": 387957
+          "views": 1340016
+        },
+        {
+          "secondChannel": "动漫剪辑",
+          "count": 1,
+          "views": 194664
+        },
+        {
+          "secondChannel": "同人动画",
+          "count": 1,
+          "views": 890368
         }
       ]
     },
     {
       "firstChannel": "GMV",
       "count": 5,
-      "views": 1649063,
-      "avgViews": 329813,
-      "like": 121768,
-      "coin": 19249,
-      "favorite": 43569,
+      "views": 1485219,
+      "avgViews": 297044,
+      "like": 144946,
+      "coin": 28473,
+      "favorite": 65653,
       "secondChannels": [
         {
           "secondChannel": "原创音乐",
-          "count": 1,
-          "views": 100872
+          "count": 2,
+          "views": 439659
         },
         {
           "secondChannel": "休闲/小游戏",
           "count": 1,
-          "views": 178913
+          "views": 589598
         },
         {
-          "secondChannel": "其他游戏",
+          "secondChannel": "单人RPG游戏",
           "count": 1,
-          "views": 624898
+          "views": 71495
         },
         {
           "secondChannel": "AI影视",
           "count": 1,
-          "views": 264710
+          "views": 384467
+        }
+      ]
+    },
+    {
+      "firstChannel": "鬼畜调教",
+      "count": 5,
+      "views": 9592240,
+      "avgViews": 1918448,
+      "like": 363410,
+      "coin": 22355,
+      "favorite": 87621,
+      "secondChannels": [
+        {
+          "secondChannel": "鬼畜综合",
+          "count": 4,
+          "views": 9472685
+        },
+        {
+          "secondChannel": "随拍·综合",
+          "count": 1,
+          "views": 119555
+        }
+      ]
+    },
+    {
+      "firstChannel": "特摄",
+      "count": 5,
+      "views": 2817393,
+      "avgViews": 563479,
+      "like": 314475,
+      "coin": 49797,
+      "favorite": 126611,
+      "secondChannels": [
+        {
+          "secondChannel": "特摄",
+          "count": 3,
+          "views": 318235
+        },
+        {
+          "secondChannel": "音乐现场",
+          "count": 1,
+          "views": 1420592
         },
         {
           "secondChannel": "同人动画",
           "count": 1,
-          "views": 479670
+          "views": 1078566
+        }
+      ]
+    },
+    {
+      "firstChannel": "VOCALOID·UTAU",
+      "count": 4,
+      "views": 2703975,
+      "avgViews": 675994,
+      "like": 332576,
+      "coin": 72167,
+      "favorite": 164108,
+      "secondChannels": [
+        {
+          "secondChannel": "VOCALOID",
+          "count": 3,
+          "views": 1671147
+        },
+        {
+          "secondChannel": "鬼畜综合",
+          "count": 1,
+          "views": 1032828
+        }
+      ]
+    },
+    {
+      "firstChannel": "仿妆cos",
+      "count": 4,
+      "views": 595527,
+      "avgViews": 148882,
+      "like": 73741,
+      "coin": 17051,
+      "favorite": 22423,
+      "secondChannels": [
+        {
+          "secondChannel": "翻唱",
+          "count": 1,
+          "views": 250745
+        },
+        {
+          "secondChannel": "颜值·网红舞",
+          "count": 1,
+          "views": 183410
+        },
+        {
+          "secondChannel": "cosplay",
+          "count": 1,
+          "views": 46462
+        },
+        {
+          "secondChannel": "同人动画",
+          "count": 1,
+          "views": 114910
+        }
+      ]
+    },
+    {
+      "firstChannel": "短片",
+      "count": 4,
+      "views": 6685946,
+      "avgViews": 1671487,
+      "like": 221746,
+      "coin": 13088,
+      "favorite": 73265,
+      "secondChannels": [
+        {
+          "secondChannel": "剧情演绎",
+          "count": 2,
+          "views": 784367
+        },
+        {
+          "secondChannel": "原创音乐",
+          "count": 1,
+          "views": 959802
+        },
+        {
+          "secondChannel": "AI影视",
+          "count": 1,
+          "views": 4941777
         }
       ]
     },
     {
       "firstChannel": "翻唱",
       "count": 4,
-      "views": 4465139,
-      "avgViews": 1116285,
-      "like": 589483,
-      "coin": 131481,
-      "favorite": 178446,
+      "views": 5289956,
+      "avgViews": 1322489,
+      "like": 685990,
+      "coin": 157530,
+      "favorite": 210159,
       "secondChannels": [
         {
           "secondChannel": "翻唱",
-          "count": 3,
-          "views": 3642351
+          "count": 2,
+          "views": 3959482
         },
         {
           "secondChannel": "随拍·综合",
           "count": 1,
-          "views": 822788
-        }
-      ]
-    },
-    {
-      "firstChannel": "美食制作",
-      "count": 4,
-      "views": 5889787,
-      "avgViews": 1472447,
-      "like": 396436,
-      "coin": 26326,
-      "favorite": 46236,
-      "secondChannels": [
-        {
-          "secondChannel": "美食制作",
-          "count": 3,
-          "views": 4080444
-        },
-        {
-          "secondChannel": "美食记录",
-          "count": 1,
-          "views": 1809343
-        }
-      ]
-    },
-    {
-      "firstChannel": "极客DIY",
-      "count": 4,
-      "views": 5333464,
-      "avgViews": 1333366,
-      "like": 424937,
-      "coin": 18622,
-      "favorite": 74373,
-      "secondChannels": [
-        {
-          "secondChannel": "自制发明/设备",
-          "count": 2,
-          "views": 3867398
-        },
-        {
-          "secondChannel": "其他手工",
-          "count": 1,
-          "views": 1051097
-        },
-        {
-          "secondChannel": "猫",
-          "count": 1,
-          "views": 414969
-        }
-      ]
-    },
-    {
-      "firstChannel": "MMD·3D",
-      "count": 4,
-      "views": 2075126,
-      "avgViews": 518782,
-      "like": 234372,
-      "coin": 13243,
-      "favorite": 49225,
-      "secondChannels": [
-        {
-          "secondChannel": "同人动画",
-          "count": 3,
-          "views": 1254587
-        },
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 820539
-        }
-      ]
-    },
-    {
-      "firstChannel": "MV",
-      "count": 3,
-      "views": 3928423,
-      "avgViews": 1309474,
-      "like": 349063,
-      "coin": 149530,
-      "favorite": 115109,
-      "secondChannels": [
-        {
-          "secondChannel": "单人RPG游戏",
-          "count": 1,
-          "views": 3223434
-        },
-        {
-          "secondChannel": "VOCALOID",
-          "count": 1,
-          "views": 609150
+          "views": 1256523
         },
         {
           "secondChannel": "原创音乐",
           "count": 1,
-          "views": 95839
+          "views": 73951
+        }
+      ]
+    },
+    {
+      "firstChannel": "科工机械",
+      "count": 4,
+      "views": 3626387,
+      "avgViews": 906597,
+      "like": 165816,
+      "coin": 9394,
+      "favorite": 33366,
+      "secondChannels": [
+        {
+          "secondChannel": "工程机械",
+          "count": 2,
+          "views": 258392
+        },
+        {
+          "secondChannel": "时政资讯",
+          "count": 1,
+          "views": 161381
+        },
+        {
+          "secondChannel": "科学科普",
+          "count": 1,
+          "views": 3206614
+        }
+      ]
+    },
+    {
+      "firstChannel": "计算机技术",
+      "count": 4,
+      "views": 2063327,
+      "avgViews": 515832,
+      "like": 126082,
+      "coin": 13963,
+      "favorite": 34086,
+      "secondChannels": [
+        {
+          "secondChannel": "AI杂谈",
+          "count": 3,
+          "views": 1542590
+        },
+        {
+          "secondChannel": "应试教育",
+          "count": 1,
+          "views": 520737
+        }
+      ]
+    },
+    {
+      "firstChannel": "乐评盘点",
+      "count": 4,
+      "views": 3125714,
+      "avgViews": 781429,
+      "like": 127257,
+      "coin": 24545,
+      "favorite": 57908,
+      "secondChannels": [
+        {
+          "secondChannel": "乐评盘点",
+          "count": 1,
+          "views": 771183
+        },
+        {
+          "secondChannel": "电台·歌单",
+          "count": 1,
+          "views": 1631120
+        },
+        {
+          "secondChannel": "AI杂谈",
+          "count": 1,
+          "views": 127832
+        },
+        {
+          "secondChannel": "AI影视",
+          "count": 1,
+          "views": 595579
+        }
+      ]
+    },
+    {
+      "firstChannel": "国产原创相关",
+      "count": 3,
+      "views": 2335930,
+      "avgViews": 778643,
+      "like": 68596,
+      "coin": 3615,
+      "favorite": 10405,
+      "secondChannels": [
+        {
+          "secondChannel": "短剧短片",
+          "count": 1,
+          "views": 1988339
+        },
+        {
+          "secondChannel": "剧情演绎",
+          "count": 1,
+          "views": 145499
+        },
+        {
+          "secondChannel": "动漫速读",
+          "count": 1,
+          "views": 202092
+        }
+      ]
+    },
+    {
+      "firstChannel": "财经商业",
+      "count": 3,
+      "views": 2919272,
+      "avgViews": 973091,
+      "like": 165080,
+      "coin": 34855,
+      "favorite": 47020,
+      "secondChannels": [
+        {
+          "secondChannel": "AI影视",
+          "count": 1,
+          "views": 834694
+        },
+        {
+          "secondChannel": "商业财经",
+          "count": 1,
+          "views": 1917099
+        },
+        {
+          "secondChannel": "人文历史",
+          "count": 1,
+          "views": 167479
         }
       ]
     },
     {
       "firstChannel": "竞技体育",
       "count": 3,
-      "views": 2923923,
-      "avgViews": 974641,
-      "like": 165286,
-      "coin": 7901,
-      "favorite": 9055,
+      "views": 5149969,
+      "avgViews": 1716656,
+      "like": 386594,
+      "coin": 13449,
+      "favorite": 17348,
       "secondChannels": [
         {
           "secondChannel": "街舞",
           "count": 1,
-          "views": 763760
+          "views": 3295944
+        },
+        {
+          "secondChannel": "鞋服穿搭",
+          "count": 1,
+          "views": 515233
         },
         {
           "secondChannel": "影视正片搬运",
           "count": 1,
-          "views": 1027593
-        },
-        {
-          "secondChannel": "体育赛事",
-          "count": 1,
-          "views": 1132570
+          "views": 1338792
         }
       ]
     },
     {
-      "firstChannel": "VOCALOID·UTAU",
+      "firstChannel": "娱乐杂谈",
       "count": 3,
-      "views": 1680882,
-      "avgViews": 560294,
-      "like": 195355,
-      "coin": 45015,
-      "favorite": 98721,
+      "views": 1928904,
+      "avgViews": 642968,
+      "like": 115452,
+      "coin": 29003,
+      "favorite": 16079,
       "secondChannels": [
         {
-          "secondChannel": "VOCALOID",
+          "secondChannel": "娱乐评论",
           "count": 2,
-          "views": 836705
+          "views": 1471298
         },
         {
-          "secondChannel": "鬼畜综合",
+          "secondChannel": "AI杂谈",
           "count": 1,
-          "views": 844177
+          "views": 457606
         }
       ]
     },
     {
-      "firstChannel": "鬼畜调教",
+      "firstChannel": "美食测评",
       "count": 3,
-      "views": 7380114,
-      "avgViews": 2460038,
-      "like": 257323,
-      "coin": 13962,
-      "favorite": 62353,
+      "views": 1368803,
+      "avgViews": 456268,
+      "like": 47259,
+      "coin": 5793,
+      "favorite": 7100,
       "secondChannels": [
         {
-          "secondChannel": "鬼畜综合",
-          "count": 3,
-          "views": 7380114
-        }
-      ]
-    },
-    {
-      "firstChannel": "综艺",
-      "count": 3,
-      "views": 1869590,
-      "avgViews": 623197,
-      "like": 68864,
-      "coin": 24986,
-      "favorite": 15676,
-      "secondChannels": [
-        {
-          "secondChannel": "休闲/小游戏",
+          "secondChannel": "美食探店",
           "count": 1,
-          "views": 314647
+          "views": 245825
         },
         {
-          "secondChannel": "随拍·综合",
+          "secondChannel": "UP主小综艺",
           "count": 1,
-          "views": 755347
+          "views": 86385
         },
         {
-          "secondChannel": "射击游戏",
+          "secondChannel": "美食测评",
           "count": 1,
-          "views": 799596
-        }
-      ]
-    },
-    {
-      "firstChannel": "音乐现场",
-      "count": 3,
-      "views": 1117659,
-      "avgViews": 372553,
-      "like": 60681,
-      "coin": 45949,
-      "favorite": 25536,
-      "secondChannels": [
-        {
-          "secondChannel": "音乐现场",
-          "count": 3,
-          "views": 1117659
-        }
-      ]
-    },
-    {
-      "firstChannel": "短片",
-      "count": 3,
-      "views": 8397574,
-      "avgViews": 2799191,
-      "like": 282406,
-      "coin": 15275,
-      "favorite": 116104,
-      "secondChannels": [
-        {
-          "secondChannel": "AI影视",
-          "count": 1,
-          "views": 4347923
-        },
-        {
-          "secondChannel": "特摄",
-          "count": 1,
-          "views": 2551522
-        },
-        {
-          "secondChannel": "短剧短片",
-          "count": 1,
-          "views": 1498129
-        }
-      ]
-    },
-    {
-      "firstChannel": "明星综合",
-      "count": 3,
-      "views": 1408280,
-      "avgViews": 469427,
-      "like": 65238,
-      "coin": 11186,
-      "favorite": 29485,
-      "secondChannels": [
-        {
-          "secondChannel": "娱乐综艺正片",
-          "count": 2,
-          "views": 1121514
-        },
-        {
-          "secondChannel": "其他游戏",
-          "count": 1,
-          "views": 286766
-        }
-      ]
-    },
-    {
-      "firstChannel": "特摄",
-      "count": 3,
-      "views": 1606410,
-      "avgViews": 535470,
-      "like": 212692,
-      "coin": 35902,
-      "favorite": 88877,
-      "secondChannels": [
-        {
-          "secondChannel": "音乐现场",
-          "count": 1,
-          "views": 659014
-        },
-        {
-          "secondChannel": "同人动画",
-          "count": 1,
-          "views": 855168
-        },
-        {
-          "secondChannel": "特摄",
-          "count": 1,
-          "views": 92228
-        }
-      ]
-    },
-    {
-      "firstChannel": "桌游棋牌",
-      "count": 2,
-      "views": 978000,
-      "avgViews": 489000,
-      "like": 111081,
-      "coin": 52672,
-      "favorite": 26405,
-      "secondChannels": [
-        {
-          "secondChannel": "SLG游戏",
-          "count": 1,
-          "views": 248272
-        },
-        {
-          "secondChannel": "休闲/小游戏",
-          "count": 1,
-          "views": 729728
-        }
-      ]
-    },
-    {
-      "firstChannel": "音乐综合",
-      "count": 2,
-      "views": 2894164,
-      "avgViews": 1447082,
-      "like": 128122,
-      "coin": 18419,
-      "favorite": 52872,
-      "secondChannels": [
-        {
-          "secondChannel": "电台·歌单",
-          "count": 1,
-          "views": 492986
-        },
-        {
-          "secondChannel": "乐评盘点",
-          "count": 1,
-          "views": 2401178
-        }
-      ]
-    },
-    {
-      "firstChannel": "篮球",
-      "count": 2,
-      "views": 1665257,
-      "avgViews": 832629,
-      "like": 103567,
-      "coin": 1614,
-      "favorite": 17411,
-      "secondChannels": [
-        {
-          "secondChannel": "体育竞速游戏",
-          "count": 1,
-          "views": 1437209
-        },
-        {
-          "secondChannel": "篮球",
-          "count": 1,
-          "views": 228048
-        }
-      ]
-    },
-    {
-      "firstChannel": "预告·资讯",
-      "count": 2,
-      "views": 757900,
-      "avgViews": 378950,
-      "like": 26320,
-      "coin": 8993,
-      "favorite": 12567,
-      "secondChannels": [
-        {
-          "secondChannel": "单机主机类游戏",
-          "count": 1,
-          "views": 240341
-        },
-        {
-          "secondChannel": "娱乐综艺正片",
-          "count": 1,
-          "views": 517559
-        }
-      ]
-    },
-    {
-      "firstChannel": "赛车",
-      "count": 2,
-      "views": 1160945,
-      "avgViews": 580473,
-      "like": 56704,
-      "coin": 22005,
-      "favorite": 7940,
-      "secondChannels": [
-        {
-          "secondChannel": "汽车测评",
-          "count": 1,
-          "views": 802605
-        },
-        {
-          "secondChannel": "汽车技术",
-          "count": 1,
-          "views": 358340
+          "views": 1036593
         }
       ]
     },
     {
       "firstChannel": "软件应用",
       "count": 2,
-      "views": 505707,
-      "avgViews": 252854,
-      "like": 34061,
-      "coin": 7492,
-      "favorite": 10510,
+      "views": 1929301,
+      "avgViews": 964651,
+      "like": 100910,
+      "coin": 38853,
+      "favorite": 50639,
       "secondChannels": [
         {
           "secondChannel": "AI杂谈",
           "count": 2,
-          "views": 505707
+          "views": 1929301
+        }
+      ]
+    },
+    {
+      "firstChannel": "桌游棋牌",
+      "count": 2,
+      "views": 2314502,
+      "avgViews": 1157251,
+      "like": 261479,
+      "coin": 120102,
+      "favorite": 54782,
+      "secondChannels": [
+        {
+          "secondChannel": "SLG游戏",
+          "count": 1,
+          "views": 1295205
+        },
+        {
+          "secondChannel": "休闲/小游戏",
+          "count": 1,
+          "views": 1019297
+        }
+      ]
+    },
+    {
+      "firstChannel": "MMD·3D",
+      "count": 2,
+      "views": 2586430,
+      "avgViews": 1293215,
+      "like": 215704,
+      "coin": 8771,
+      "favorite": 54033,
+      "secondChannels": [
+        {
+          "secondChannel": "AI影视",
+          "count": 2,
+          "views": 2586430
         }
       ]
     },
     {
       "firstChannel": "三农",
       "count": 2,
-      "views": 751330,
-      "avgViews": 375665,
-      "like": 45893,
-      "coin": 2376,
-      "favorite": 4414,
+      "views": 741827,
+      "avgViews": 370914,
+      "like": 53387,
+      "coin": 6633,
+      "favorite": 6723,
       "secondChannels": [
         {
+          "secondChannel": "综合资讯",
+          "count": 1,
+          "views": 234501
+        },
+        {
           "secondChannel": "美食制作",
-          "count": 2,
-          "views": 751330
+          "count": 1,
+          "views": 507326
         }
       ]
     },
     {
-      "firstChannel": "演奏",
+      "firstChannel": "综艺",
       "count": 2,
-      "views": 4349952,
-      "avgViews": 2174976,
-      "like": 292062,
-      "coin": 46325,
-      "favorite": 77594,
+      "views": 1655166,
+      "avgViews": 827583,
+      "like": 106732,
+      "coin": 34777,
+      "favorite": 23277,
       "secondChannels": [
         {
-          "secondChannel": "演奏",
+          "secondChannel": "休闲/小游戏",
           "count": 1,
-          "views": 520959
+          "views": 677764
         },
         {
-          "secondChannel": "翻唱",
+          "secondChannel": "随拍·综合",
           "count": 1,
-          "views": 3828993
+          "views": 977402
+        }
+      ]
+    },
+    {
+      "firstChannel": "预告·资讯",
+      "count": 2,
+      "views": 1654322,
+      "avgViews": 827161,
+      "like": 42993,
+      "coin": 13111,
+      "favorite": 18359,
+      "secondChannels": [
+        {
+          "secondChannel": "娱乐综艺正片",
+          "count": 1,
+          "views": 1108984
+        },
+        {
+          "secondChannel": "单机主机类游戏",
+          "count": 1,
+          "views": 545338
+        }
+      ]
+    },
+    {
+      "firstChannel": "极客DIY",
+      "count": 2,
+      "views": 2956073,
+      "avgViews": 1478037,
+      "like": 168777,
+      "coin": 12460,
+      "favorite": 29332,
+      "secondChannels": [
+        {
+          "secondChannel": "其他手工",
+          "count": 1,
+          "views": 2305057
+        },
+        {
+          "secondChannel": "自制发明/设备",
+          "count": 1,
+          "views": 651016
+        }
+      ]
+    },
+    {
+      "firstChannel": "模玩·周边",
+      "count": 2,
+      "views": 324772,
+      "avgViews": 162386,
+      "like": 24031,
+      "coin": 4041,
+      "favorite": 7927,
+      "secondChannels": [
+        {
+          "secondChannel": "模玩周边",
+          "count": 2,
+          "views": 324772
+        }
+      ]
+    },
+    {
+      "firstChannel": "赛车",
+      "count": 2,
+      "views": 1156130,
+      "avgViews": 578065,
+      "like": 77127,
+      "coin": 29057,
+      "favorite": 9245,
+      "secondChannels": [
+        {
+          "secondChannel": "汽车测评",
+          "count": 1,
+          "views": 1080983
+        },
+        {
+          "secondChannel": "汽车文化",
+          "count": 1,
+          "views": 75147
         }
       ]
     },
     {
       "firstChannel": "亲子",
       "count": 2,
-      "views": 7329234,
-      "avgViews": 3664617,
-      "like": 467308,
-      "coin": 33033,
-      "favorite": 46154,
+      "views": 7829286,
+      "avgViews": 3914643,
+      "like": 436804,
+      "coin": 8962,
+      "favorite": 46699,
       "secondChannels": [
+        {
+          "secondChannel": "同人动画",
+          "count": 1,
+          "views": 90193
+        },
         {
           "secondChannel": "亲子综合",
           "count": 1,
-          "views": 6998304
+          "views": 7739093
+        }
+      ]
+    },
+    {
+      "firstChannel": "足球",
+      "count": 2,
+      "views": 342570,
+      "avgViews": 171285,
+      "like": 11246,
+      "coin": 2065,
+      "favorite": 1381,
+      "secondChannels": [
+        {
+          "secondChannel": "体育赛事",
+          "count": 2,
+          "views": 342570
+        }
+      ]
+    },
+    {
+      "firstChannel": "热点",
+      "count": 2,
+      "views": 529808,
+      "avgViews": 264904,
+      "like": 79846,
+      "coin": 2158,
+      "favorite": 3914,
+      "secondChannels": [
+        {
+          "secondChannel": "海外资讯",
+          "count": 1,
+          "views": 235126
         },
         {
-          "secondChannel": "随拍·综合",
+          "secondChannel": "社会资讯",
           "count": 1,
-          "views": 330930
+          "views": 294682
         }
       ]
     },
     {
       "firstChannel": "运动综合",
       "count": 2,
-      "views": 5051850,
-      "avgViews": 2525925,
-      "like": 220972,
-      "coin": 48587,
-      "favorite": 55219,
+      "views": 5459471,
+      "avgViews": 2729736,
+      "like": 244552,
+      "coin": 51470,
+      "favorite": 60620,
       "secondChannels": [
-        {
-          "secondChannel": "武术",
-          "count": 1,
-          "views": 3737307
-        },
         {
           "secondChannel": "剧情演绎",
           "count": 1,
-          "views": 1314543
-        }
-      ]
-    },
-    {
-      "firstChannel": "汪星人",
-      "count": 2,
-      "views": 2448427,
-      "avgViews": 1224214,
-      "like": 359348,
-      "coin": 48425,
-      "favorite": 24841,
-      "secondChannels": [
-        {
-          "secondChannel": "社会观察",
-          "count": 1,
-          "views": 1639605
+          "views": 1477510
         },
         {
-          "secondChannel": "AI影视",
+          "secondChannel": "武术",
           "count": 1,
-          "views": 808822
+          "views": 3981961
         }
       ]
     },
     {
-      "firstChannel": "仿妆cos",
+      "firstChannel": "演奏",
       "count": 2,
-      "views": 2867073,
-      "avgViews": 1433537,
-      "like": 296908,
-      "coin": 27158,
-      "favorite": 56435,
+      "views": 4972033,
+      "avgViews": 2486017,
+      "like": 323639,
+      "coin": 50586,
+      "favorite": 87088,
       "secondChannels": [
+        {
+          "secondChannel": "演奏",
+          "count": 1,
+          "views": 656568
+        },
         {
           "secondChannel": "翻唱",
           "count": 1,
-          "views": 2797344
-        },
-        {
-          "secondChannel": "同人动画",
-          "count": 1,
-          "views": 69729
+          "views": 4315465
         }
       ]
     },
     {
-      "firstChannel": "动物二创",
+      "firstChannel": "新能源车",
       "count": 2,
-      "views": 7189340,
-      "avgViews": 3594670,
-      "like": 184693,
-      "coin": 14564,
-      "favorite": 52894,
+      "views": 259041,
+      "avgViews": 129521,
+      "like": 14796,
+      "coin": 3054,
+      "favorite": 3029,
       "secondChannels": [
         {
-          "secondChannel": "野生动物·动物解说科普",
+          "secondChannel": "商业财经",
           "count": 1,
-          "views": 5540222
+          "views": 54755
         },
         {
-          "secondChannel": "动物综合·二创",
+          "secondChannel": "汽车生活",
           "count": 1,
-          "views": 1649118
-        }
-      ]
-    },
-    {
-      "firstChannel": "喵星人",
-      "count": 2,
-      "views": 1640080,
-      "avgViews": 820040,
-      "like": 107505,
-      "coin": 3534,
-      "favorite": 17220,
-      "secondChannels": [
-        {
-          "secondChannel": "美食探店",
-          "count": 1,
-          "views": 708004
-        },
-        {
-          "secondChannel": "猫",
-          "count": 1,
-          "views": 932076
-        }
-      ]
-    },
-    {
-      "firstChannel": "原创音乐",
-      "count": 2,
-      "views": 1022000,
-      "avgViews": 511000,
-      "like": 37244,
-      "coin": 6587,
-      "favorite": 11103,
-      "secondChannels": [
-        {
-          "secondChannel": "同人动画",
-          "count": 1,
-          "views": 66924
-        },
-        {
-          "secondChannel": "单机主机类游戏",
-          "count": 1,
-          "views": 955076
-        }
-      ]
-    },
-    {
-      "firstChannel": "美食测评",
-      "count": 2,
-      "views": 980592,
-      "avgViews": 490296,
-      "like": 32028,
-      "coin": 3415,
-      "favorite": 5711,
-      "secondChannels": [
-        {
-          "secondChannel": "美食测评",
-          "count": 1,
-          "views": 844109
-        },
-        {
-          "secondChannel": "美食制作",
-          "count": 1,
-          "views": 136483
+          "views": 204286
         }
       ]
     },
     {
       "firstChannel": "国产动画",
       "count": 1,
-      "views": 3782677,
-      "avgViews": 3782677,
-      "like": 101516,
-      "coin": 133244,
-      "favorite": 17310,
+      "views": 1806757,
+      "avgViews": 1806757,
+      "like": 24358,
+      "coin": 24453,
+      "favorite": 3028,
       "secondChannels": [
         {
           "secondChannel": "未分类",
           "count": 1,
-          "views": 3782677
+          "views": 1806757
         }
       ]
     },
     {
-      "firstChannel": "社会·美食·旅行",
+      "firstChannel": "资讯",
       "count": 1,
-      "views": 1878628,
-      "avgViews": 1878628,
-      "like": 7091,
-      "coin": 1818,
-      "favorite": 1562,
+      "views": 1692090,
+      "avgViews": 1692090,
+      "like": 92727,
+      "coin": 99410,
+      "favorite": 26087,
       "secondChannels": [
         {
           "secondChannel": "未分类",
           "count": 1,
-          "views": 1878628
-        }
-      ]
-    },
-    {
-      "firstChannel": "财经商业",
-      "count": 1,
-      "views": 1378470,
-      "avgViews": 1378470,
-      "like": 62664,
-      "coin": 22799,
-      "favorite": 22320,
-      "secondChannels": [
-        {
-          "secondChannel": "商业财经",
-          "count": 1,
-          "views": 1378470
-        }
-      ]
-    },
-    {
-      "firstChannel": "音MAD",
-      "count": 1,
-      "views": 2921688,
-      "avgViews": 2921688,
-      "like": 261707,
-      "coin": 2499,
-      "favorite": 45344,
-      "secondChannels": [
-        {
-          "secondChannel": "电台·歌单",
-          "count": 1,
-          "views": 2921688
-        }
-      ]
-    },
-    {
-      "firstChannel": "野生技能协会",
-      "count": 1,
-      "views": 210296,
-      "avgViews": 210296,
-      "like": 8207,
-      "coin": 1105,
-      "favorite": 1885,
-      "secondChannels": [
-        {
-          "secondChannel": "自制发明/设备",
-          "count": 1,
-          "views": 210296
+          "views": 1692090
         }
       ]
     },
     {
       "firstChannel": "明星舞蹈",
       "count": 1,
-      "views": 213521,
-      "avgViews": 213521,
-      "like": 14769,
-      "coin": 2687,
-      "favorite": 9842,
+      "views": 1064541,
+      "avgViews": 1064541,
+      "like": 42415,
+      "coin": 6403,
+      "favorite": 27925,
       "secondChannels": [
         {
           "secondChannel": "明星舞蹈",
           "count": 1,
-          "views": 213521
+          "views": 1064541
         }
       ]
     },
     {
-      "firstChannel": "田园美食",
+      "firstChannel": "汪星人",
       "count": 1,
-      "views": 157957,
-      "avgViews": 157957,
-      "like": 10697,
-      "coin": 1831,
-      "favorite": 970,
+      "views": 2965298,
+      "avgViews": 2965298,
+      "like": 76824,
+      "coin": 1062,
+      "favorite": 23327,
       "secondChannels": [
         {
-          "secondChannel": "美食记录",
+          "secondChannel": "动物综合·二创",
           "count": 1,
-          "views": 157957
+          "views": 2965298
         }
       ]
     },
     {
-      "firstChannel": "职业职场",
+      "firstChannel": "音乐现场",
       "count": 1,
-      "views": 932616,
-      "avgViews": 932616,
-      "like": 49330,
-      "coin": 1413,
-      "favorite": 15838,
+      "views": 1197064,
+      "avgViews": 1197064,
+      "like": 39325,
+      "coin": 28805,
+      "favorite": 16805,
       "secondChannels": [
         {
-          "secondChannel": "单机主机类游戏",
+          "secondChannel": "音乐现场",
           "count": 1,
-          "views": 932616
+          "views": 1197064
         }
       ]
     },
     {
-      "firstChannel": "音游",
+      "firstChannel": "篮球",
       "count": 1,
-      "views": 1415265,
-      "avgViews": 1415265,
-      "like": 101934,
-      "coin": 2679,
-      "favorite": 33018,
+      "views": 1840196,
+      "avgViews": 1840196,
+      "like": 111270,
+      "coin": 1072,
+      "favorite": 18752,
       "secondChannels": [
         {
-          "secondChannel": "音游舞游",
+          "secondChannel": "体育竞速游戏",
           "count": 1,
-          "views": 1415265
+          "views": 1840196
         }
       ]
     },
     {
-      "firstChannel": "社会",
+      "firstChannel": "音MAD",
       "count": 1,
-      "views": 1105385,
-      "avgViews": 1105385,
-      "like": 48715,
-      "coin": 2227,
-      "favorite": 2194,
+      "views": 3477661,
+      "avgViews": 3477661,
+      "like": 308435,
+      "coin": 3193,
+      "favorite": 52695,
       "secondChannels": [
         {
-          "secondChannel": "时政资讯",
+          "secondChannel": "电台·歌单",
           "count": 1,
-          "views": 1105385
+          "views": 3477661
         }
       ]
     },
     {
-      "firstChannel": "新能源车",
+      "firstChannel": "MV",
       "count": 1,
-      "views": 164020,
-      "avgViews": 164020,
-      "like": 7631,
-      "coin": 1961,
-      "favorite": 1135,
+      "views": 3670332,
+      "avgViews": 3670332,
+      "like": 268361,
+      "coin": 111647,
+      "favorite": 58498,
       "secondChannels": [
         {
-          "secondChannel": "汽车测评",
+          "secondChannel": "单人RPG游戏",
           "count": 1,
-          "views": 164020
-        }
-      ]
-    },
-    {
-      "firstChannel": "时尚潮流",
-      "count": 1,
-      "views": 2099360,
-      "avgViews": 2099360,
-      "like": 420482,
-      "coin": 14751,
-      "favorite": 124381,
-      "secondChannels": [
-        {
-          "secondChannel": "时尚综合",
-          "count": 1,
-          "views": 2099360
-        }
-      ]
-    },
-    {
-      "firstChannel": "娱乐粉丝创作",
-      "count": 1,
-      "views": 180596,
-      "avgViews": 180596,
-      "like": 11627,
-      "coin": 872,
-      "favorite": 3670,
-      "secondChannels": [
-        {
-          "secondChannel": "同人动画",
-          "count": 1,
-          "views": 180596
+          "views": 3670332
         }
       ]
     },
     {
       "firstChannel": "穿搭",
       "count": 1,
-      "views": 80514,
-      "avgViews": 80514,
-      "like": 3631,
-      "coin": 3031,
-      "favorite": 1129,
+      "views": 83824,
+      "avgViews": 83824,
+      "like": 7423,
+      "coin": 4369,
+      "favorite": 7449,
       "secondChannels": [
         {
-          "secondChannel": "户外装备",
+          "secondChannel": "时尚解读",
           "count": 1,
-          "views": 80514
+          "views": 83824
         }
       ]
     },
     {
-      "firstChannel": "美妆护肤",
+      "firstChannel": "原创音乐",
       "count": 1,
-      "views": 983052,
-      "avgViews": 983052,
-      "like": 72209,
-      "coin": 1816,
-      "favorite": 4200,
+      "views": 137932,
+      "avgViews": 137932,
+      "like": 24117,
+      "coin": 4693,
+      "favorite": 5677,
       "secondChannels": [
         {
-          "secondChannel": "美妆",
+          "secondChannel": "原创音乐",
           "count": 1,
-          "views": 983052
+          "views": 137932
+        }
+      ]
+    },
+    {
+      "firstChannel": "家居房产",
+      "count": 1,
+      "views": 138134,
+      "avgViews": 138134,
+      "like": 12606,
+      "coin": 3164,
+      "favorite": 3108,
+      "secondChannels": [
+        {
+          "secondChannel": "中外生活vlog",
+          "count": 1,
+          "views": 138134
+        }
+      ]
+    },
+    {
+      "firstChannel": "田园美食",
+      "count": 1,
+      "views": 281143,
+      "avgViews": 281143,
+      "like": 15975,
+      "coin": 2883,
+      "favorite": 1240,
+      "secondChannels": [
+        {
+          "secondChannel": "美食记录",
+          "count": 1,
+          "views": 281143
+        }
+      ]
+    },
+    {
+      "firstChannel": "野生技能协会",
+      "count": 1,
+      "views": 373907,
+      "avgViews": 373907,
+      "like": 12247,
+      "coin": 1381,
+      "favorite": 3108,
+      "secondChannels": [
+        {
+          "secondChannel": "自制发明/设备",
+          "count": 1,
+          "views": 373907
         }
       ]
     }
   ],
   "topUps": [
     {
+      "name": "大牙考研",
+      "mid": 404761607,
+      "count": 4,
+      "views": 2295862,
+      "followers": 21
+    },
+    {
+      "name": "烟墨JIMOJI",
+      "mid": 1978314975,
+      "count": 4,
+      "views": 1185476,
+      "followers": 2548
+    },
+    {
       "name": "原神",
       "mid": 401742377,
-      "count": 4,
-      "views": 5712984,
+      "count": 3,
+      "views": 6415731,
       "followers": 60
+    },
+    {
+      "name": "ishowspeedsui",
+      "mid": 3537121358908282,
+      "count": 3,
+      "views": 5149969,
+      "followers": 1
+    },
+    {
+      "name": "沫子瞪片",
+      "mid": 348989367,
+      "count": 3,
+      "views": 4125054,
+      "followers": 183
+    },
+    {
+      "name": "白银之城",
+      "mid": 3546879304403742,
+      "count": 3,
+      "views": 3554180,
+      "followers": 4
     },
     {
       "name": "暴走朵拉原创手工",
       "mid": 166383182,
-      "count": 4,
-      "views": 4078910,
+      "count": 3,
+      "views": 2876139,
       "followers": 0
-    },
-    {
-      "name": "人民日报",
-      "mid": 1131457022,
-      "count": 3,
-      "views": 7124323,
-      "followers": 52
-    },
-    {
-      "name": "小橙子姐姐",
-      "mid": 35734399,
-      "count": 3,
-      "views": 3297964,
-      "followers": 660
-    },
-    {
-      "name": "冬冰",
-      "mid": 44748304,
-      "count": 3,
-      "views": 2890334,
-      "followers": 496
-    },
-    {
-      "name": "重返未来1999",
-      "mid": 1197454103,
-      "count": 3,
-      "views": 2334559,
-      "followers": 7
     },
     {
       "name": "脱缰凯Kk",
       "mid": 373388923,
       "count": 3,
-      "views": 2143436,
+      "views": 2414812,
       "followers": 35
     },
     {
-      "name": "大牙考研",
-      "mid": 404761607,
+      "name": "小橙子姐姐",
+      "mid": 35734399,
       "count": 3,
-      "views": 1783522,
-      "followers": 21
+      "views": 2187559,
+      "followers": 660
     },
     {
-      "name": "超绝可爱无邪酱",
-      "mid": 282585016,
+      "name": "战双帕弥什",
+      "mid": 382651856,
       "count": 3,
-      "views": 1380348,
-      "followers": 235
-    },
-    {
-      "name": "小片片说大片",
-      "mid": 10119428,
-      "count": 3,
-      "views": 1322041,
-      "followers": 906
-    },
-    {
-      "name": "烟墨JIMOJI",
-      "mid": 1978314975,
-      "count": 3,
-      "views": 878530,
-      "followers": 2547
+      "views": 1522885,
+      "followers": 14
     },
     {
       "name": "伤心欲茄222",
       "mid": 3493260618106936,
       "count": 2,
-      "views": 4313644,
+      "views": 6130032,
       "followers": 302
     },
     {
-      "name": "沫子瞪片",
-      "mid": 348989367,
+      "name": "這麽熊",
+      "mid": 453611709,
       "count": 2,
-      "views": 3652229,
-      "followers": 182
+      "views": 5100825,
+      "followers": 87
     },
     {
-      "name": "影视飓风",
-      "mid": 946974,
+      "name": "与山0v0",
+      "mid": 26240675,
       "count": 2,
-      "views": 3237391,
-      "followers": 688
-    },
-    {
-      "name": "童话小责",
-      "mid": 124524440,
-      "count": 2,
-      "views": 2991250,
-      "followers": 644
-    },
-    {
-      "name": "蛋某人音乐",
-      "mid": 423517587,
-      "count": 2,
-      "views": 2871587,
-      "followers": 484
+      "views": 4173816,
+      "followers": 261
     },
     {
       "name": "WY的灯塔",
       "mid": 2081637175,
       "count": 2,
-      "views": 2628652,
-      "followers": 29
-    },
-    {
-      "name": "央视新闻",
-      "mid": 456664753,
-      "count": 2,
-      "views": 2498558,
+      "views": 2993097,
       "followers": 29
     },
     {
       "name": "小王Albert",
       "mid": 1140672573,
       "count": 2,
-      "views": 2466692,
+      "views": 2848666,
       "followers": 318
     },
     {
-      "name": "周小瑜SAMA",
-      "mid": 2933837,
+      "name": "_张天琪",
+      "mid": 108331200,
       "count": 2,
-      "views": 2405361,
-      "followers": 135
+      "views": 2564698,
+      "followers": 12
     },
     {
-      "name": "三国杀",
-      "mid": 587050283,
+      "name": "重返未来1999",
+      "mid": 1197454103,
       "count": 2,
-      "views": 2289755,
-      "followers": 228
+      "views": 2289420,
+      "followers": 7
     },
     {
-      "name": "BLG电子竞技俱乐部",
-      "mid": 268999208,
+      "name": "冬冰",
+      "mid": 44748304,
       "count": 2,
-      "views": 2221991,
-      "followers": 312
+      "views": 2207073,
+      "followers": 497
+    },
+    {
+      "name": "青默ya",
+      "mid": 168094862,
+      "count": 2,
+      "views": 2015346,
+      "followers": 246
+    },
+    {
+      "name": "云耀yoke",
+      "mid": 11022243,
+      "count": 2,
+      "views": 1732987,
+      "followers": 275
+    },
+    {
+      "name": "行者道荣",
+      "mid": 3537118582278552,
+      "count": 2,
+      "views": 1715841,
+      "followers": 11
+    },
+    {
+      "name": "波士顿圆脸",
+      "mid": 346563107,
+      "count": 2,
+      "views": 1509787,
+      "followers": 45
+    },
+    {
+      "name": "三国杀一将成名",
+      "mid": 1254932367,
+      "count": 2,
+      "views": 1387933,
+      "followers": 73
+    },
+    {
+      "name": "世界见闻录",
+      "mid": 316627722,
+      "count": 2,
+      "views": 1323833,
+      "followers": 216
+    },
+    {
+      "name": "少女前线2-追放制作组",
+      "mid": 697654195,
+      "count": 2,
+      "views": 1314082,
+      "followers": 10
+    },
+    {
+      "name": "Key725",
+      "mid": 11332884,
+      "count": 2,
+      "views": 1302682,
+      "followers": 177
+    },
+    {
+      "name": "超绝可爱无邪酱",
+      "mid": 282585016,
+      "count": 2,
+      "views": 1273056,
+      "followers": 235
+    },
+    {
+      "name": "YIFUHEYAN-5",
+      "mid": 1288498984,
+      "count": 2,
+      "views": 1260937,
+      "followers": 31
+    },
+    {
+      "name": "土味土豆片",
+      "mid": 21245706,
+      "count": 2,
+      "views": 1192219,
+      "followers": 192
     },
     {
       "name": "-碱式碳酸咸鱼-",
       "mid": 12073864,
       "count": 2,
-      "views": 2118125,
+      "views": 1177245,
       "followers": 172
-    },
-    {
-      "name": "与山0v0",
-      "mid": 26240675,
-      "count": 2,
-      "views": 2087693,
-      "followers": 261
-    },
-    {
-      "name": "混饭达人",
-      "mid": 688489329,
-      "count": 2,
-      "views": 1829281,
-      "followers": 69
-    },
-    {
-      "name": "ishowspeedsui",
-      "mid": 3537121358908282,
-      "count": 2,
-      "views": 1791353,
-      "followers": 1
-    },
-    {
-      "name": "大雄哥Dxg",
-      "mid": 454690423,
-      "count": 2,
-      "views": 1721474,
-      "followers": 57
-    },
-    {
-      "name": "咸鱼小汉堡",
-      "mid": 4134740,
-      "count": 2,
-      "views": 1448411,
-      "followers": 712
-    },
-    {
-      "name": "地图史记",
-      "mid": 3747581307916011,
-      "count": 2,
-      "views": 1407495,
-      "followers": 1
-    },
-    {
-      "name": "人好嘴甜凯尔希",
-      "mid": 1683678,
-      "count": 2,
-      "views": 1388327,
-      "followers": 254
     }
   ],
   "duration": [
@@ -2570,89 +2551,89 @@
       "label": "<1 分钟",
       "min": 0,
       "max": 60,
-      "count": 40
+      "count": 34
     },
     {
       "label": "1-3 分钟",
       "min": 60,
       "max": 180,
-      "count": 162
+      "count": 151
     },
     {
       "label": "3-5 分钟",
       "min": 180,
       "max": 300,
-      "count": 111
+      "count": 119
     },
     {
       "label": "5-10 分钟",
       "min": 300,
       "max": 600,
-      "count": 107
+      "count": 108
     },
     {
       "label": "10-20 分钟",
       "min": 600,
       "max": 1200,
-      "count": 99
+      "count": 106
     },
     {
       "label": "20-30 分钟",
       "min": 1200,
       "max": 1800,
-      "count": 44
+      "count": 43
     },
     {
       "label": ">30 分钟",
       "min": 1800,
       "max": null,
-      "count": 71
+      "count": 76
     }
   ],
   "hourHeatmap": [
     {
       "hour": 0,
-      "count": 7
+      "count": 5
     },
     {
       "hour": 1,
-      "count": 4
+      "count": 3
     },
     {
       "hour": 2,
-      "count": 0
-    },
-    {
-      "hour": 3,
-      "count": 3
-    },
-    {
-      "hour": 4,
-      "count": 3
-    },
-    {
-      "hour": 5,
-      "count": 2
-    },
-    {
-      "hour": 6,
-      "count": 0
-    },
-    {
-      "hour": 7,
       "count": 1
     },
     {
+      "hour": 3,
+      "count": 2
+    },
+    {
+      "hour": 4,
+      "count": 2
+    },
+    {
+      "hour": 5,
+      "count": 0
+    },
+    {
+      "hour": 6,
+      "count": 2
+    },
+    {
+      "hour": 7,
+      "count": 0
+    },
+    {
       "hour": 8,
-      "count": 21
+      "count": 17
     },
     {
       "hour": 9,
-      "count": 14
+      "count": 18
     },
     {
       "hour": 10,
-      "count": 33
+      "count": 38
     },
     {
       "hour": 11,
@@ -2660,47 +2641,47 @@
     },
     {
       "hour": 12,
-      "count": 60
+      "count": 61
     },
     {
       "hour": 13,
-      "count": 25
+      "count": 23
     },
     {
       "hour": 14,
-      "count": 12
+      "count": 14
     },
     {
       "hour": 15,
-      "count": 25
+      "count": 23
     },
     {
       "hour": 16,
-      "count": 35
+      "count": 38
     },
     {
       "hour": 17,
-      "count": 81
+      "count": 96
     },
     {
       "hour": 18,
-      "count": 111
+      "count": 100
     },
     {
       "hour": 19,
-      "count": 52
+      "count": 48
     },
     {
       "hour": 20,
-      "count": 34
+      "count": 37
     },
     {
       "hour": 21,
-      "count": 19
+      "count": 25
     },
     {
       "hour": 22,
-      "count": 24
+      "count": 16
     },
     {
       "hour": 23,
@@ -2710,158 +2691,206 @@
   "topTags": [
     {
       "tag": "搞笑",
-      "count": 98
-    },
-    {
-      "tag": "我的世界",
-      "count": 29
+      "count": 112
     },
     {
       "tag": "娱乐",
-      "count": 28
+      "count": 27
+    },
+    {
+      "tag": "我的世界",
+      "count": 25
     },
     {
       "tag": "游戏",
-      "count": 28
-    },
-    {
-      "tag": "下饭",
       "count": 24
     },
     {
+      "tag": "原创",
+      "count": 22
+    },
+    {
       "tag": "抽象",
+      "count": 22
+    },
+    {
+      "tag": "下饭",
+      "count": 21
+    },
+    {
+      "tag": "生活记录",
       "count": 20
+    },
+    {
+      "tag": "二次元",
+      "count": 19
     },
     {
       "tag": "updream",
       "count": 18
     },
     {
-      "tag": "原创",
-      "count": 18
-    },
-    {
-      "tag": "历史",
-      "count": 18
-    },
-    {
-      "tag": "音乐",
+      "tag": "游戏实况",
       "count": 17
     },
     {
-      "tag": "生活记录",
+      "tag": "三角洲行动",
+      "count": 17
+    },
+    {
+      "tag": "历史",
       "count": 16
     },
     {
-      "tag": "沙盒游戏",
-      "count": 16
-    },
-    {
-      "tag": "游戏实况",
+      "tag": "科普",
       "count": 15
+    },
+    {
+      "tag": "AI",
+      "count": 15
+    },
+    {
+      "tag": "万物研究所",
+      "count": 15
+    },
+    {
+      "tag": "音乐",
+      "count": 15
+    },
+    {
+      "tag": "游戏杂谈",
+      "count": 15
+    },
+    {
+      "tag": "沙雕",
+      "count": 14
     },
     {
       "tag": "灭霸",
       "count": 14
     },
     {
-      "tag": "原神",
+      "tag": "社会",
       "count": 14
     },
     {
-      "tag": "AI",
+      "tag": "沙盒游戏",
       "count": 14
-    },
-    {
-      "tag": "万物研究所",
-      "count": 14
-    },
-    {
-      "tag": "三角洲行动",
-      "count": 13
-    },
-    {
-      "tag": "科普",
-      "count": 13
     },
     {
       "tag": "单机游戏",
-      "count": 12
-    },
-    {
-      "tag": "校园",
-      "count": 12
-    },
-    {
-      "tag": "鬼畜",
-      "count": 12
-    },
-    {
-      "tag": "探店",
-      "count": 12
-    },
-    {
-      "tag": "动画",
-      "count": 12
-    },
-    {
-      "tag": "人文",
-      "count": 12
-    },
-    {
-      "tag": "二次元",
-      "count": 12
-    },
-    {
-      "tag": "动画种草激励计划",
-      "count": 12
-    },
-    {
-      "tag": "明日方舟",
-      "count": 12
-    },
-    {
-      "tag": "社会",
-      "count": 11
-    },
-    {
-      "tag": "B站AI创造公开赛",
-      "count": 11
-    },
-    {
-      "tag": "搞笑小剧场",
-      "count": 11
-    },
-    {
-      "tag": "手工",
-      "count": 11
+      "count": 14
     },
     {
       "tag": "绝区零",
-      "count": 11
+      "count": 13
+    },
+    {
+      "tag": "鬼畜",
+      "count": 13
+    },
+    {
+      "tag": "动画",
+      "count": 13
+    },
+    {
+      "tag": "米哈游",
+      "count": 13
+    },
+    {
+      "tag": "原神",
+      "count": 13
+    },
+    {
+      "tag": "搞笑小剧场",
+      "count": 12
     },
     {
       "tag": "美食",
+      "count": 12
+    },
+    {
+      "tag": "手游",
       "count": 11
     },
     {
-      "tag": "游戏杂谈",
+      "tag": "旅游",
       "count": 11
     },
     {
-      "tag": "植物大战僵尸",
+      "tag": "探店",
+      "count": 11
+    },
+    {
+      "tag": "动画种草激励计划",
+      "count": 11
+    },
+    {
+      "tag": "吐槽",
+      "count": 11
+    },
+    {
+      "tag": "人文",
+      "count": 11
+    },
+    {
+      "tag": "校园",
+      "count": 11
+    },
+    {
+      "tag": "挽昼",
       "count": 10
     },
     {
-      "tag": "挑战",
+      "tag": "明日方舟",
       "count": 10
     },
     {
-      "tag": "像素风",
+      "tag": "王者荣耀",
       "count": 10
     },
     {
-      "tag": "pvz",
+      "tag": "大肥鱼",
+      "count": 10
+    },
+    {
+      "tag": "可爱",
+      "count": 10
+    },
+    {
+      "tag": "GTA",
+      "count": 9
+    },
+    {
+      "tag": "复仇者联盟",
+      "count": 9
+    },
+    {
+      "tag": "高能",
+      "count": 9
+    },
+    {
+      "tag": "vlog",
+      "count": 9
+    },
+    {
+      "tag": "UP主IP企划",
+      "count": 9
+    },
+    {
+      "tag": "三角洲欢乐剧场",
+      "count": 9
+    },
+    {
+      "tag": "B站AI创造公开赛",
+      "count": 9
+    },
+    {
+      "tag": "恐怖",
+      "count": 9
+    },
+    {
+      "tag": "王者荣耀UP主激励计划",
       "count": 9
     },
     {
@@ -2869,19 +2898,7 @@
       "count": 9
     },
     {
-      "tag": "GTA",
-      "count": 9
-    },
-    {
-      "tag": "手机游戏",
-      "count": 9
-    },
-    {
-      "tag": "挽昼",
-      "count": 9
-    },
-    {
-      "tag": "生存",
+      "tag": "GTA6",
       "count": 9
     },
     {
@@ -2889,63 +2906,27 @@
       "count": 9
     },
     {
-      "tag": "三角洲欢乐剧场",
-      "count": 8
+      "tag": "植物大战僵尸",
+      "count": 9
     },
     {
-      "tag": "旅游",
-      "count": 8
+      "tag": "手机游戏",
+      "count": 9
     },
     {
-      "tag": "UP主IP企划",
-      "count": 8
-    },
-    {
-      "tag": "米哈游",
-      "count": 8
-    },
-    {
-      "tag": "复仇者联盟",
-      "count": 8
-    },
-    {
-      "tag": "手游",
-      "count": 8
-    },
-    {
-      "tag": "DIY",
-      "count": 8
-    },
-    {
-      "tag": "动画短片",
-      "count": 8
-    },
-    {
-      "tag": "绘画",
-      "count": 8
-    },
-    {
-      "tag": "犯罪",
-      "count": 8
+      "tag": "日常",
+      "count": 9
     },
     {
       "tag": "悬疑",
       "count": 8
     },
     {
-      "tag": "大肥鱼",
+      "tag": "挑战",
       "count": 8
     },
     {
-      "tag": "4K",
-      "count": 8
-    },
-    {
-      "tag": "GTA6",
-      "count": 8
-    },
-    {
-      "tag": "翻唱",
+      "tag": "纪录片",
       "count": 8
     }
   ],
@@ -2955,120 +2936,120 @@
       "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
       "UP": "超绝可爱无邪酱",
       "mid": 282585016,
-      "views": 168127,
-      "like": 52657,
-      "coin": 86818,
-      "favorite": 50093,
-      "share": 281,
-      "engagement": 1.9435307832769275
+      "views": 357865,
+      "like": 77086,
+      "coin": 125087,
+      "favorite": 72471,
+      "share": 546,
+      "engagement": 1.3210232909057884
     },
     {
       "bvid": "BV1gYkpzME33",
       "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
       "UP": "土豆味小哲",
       "mid": 1987439458,
-      "views": 400814,
-      "like": 95908,
-      "coin": 147932,
-      "favorite": 95226,
-      "share": 3065,
-      "engagement": 1.4602508894399897
-    },
-    {
-      "bvid": "BV1ezkhzKECA",
-      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-      "UP": "有山先生",
-      "mid": 28626598,
-      "views": 51473,
-      "like": 13619,
-      "coin": 18204,
-      "favorite": 4742,
-      "share": 502,
-      "engagement": 1.1659122258271326
-    },
-    {
-      "bvid": "BV1Vh1VzbEZu",
-      "title": "【里梅无伤宿傩】你说我的冰是哪种水平？【B站AI创造公开赛】",
-      "UP": "超绝可爱无邪酱",
-      "mid": 282585016,
-      "views": 395079,
-      "like": 74615,
-      "coin": 121702,
-      "favorite": 69111,
-      "share": 900,
-      "engagement": 1.1570875698278067
-    },
-    {
-      "bvid": "BV1nJkbz3Evj",
-      "title": "完结撒花！妖精圆桌领域最后的惊天逆转是什么？ 精读《FGO》剧情P49",
-      "UP": "克罗斯ChrisWayne",
-      "mid": 247313634,
-      "views": 38718,
-      "like": 8913,
-      "coin": 12519,
-      "favorite": 4188,
-      "share": 739,
-      "engagement": 1.1122991890076968
+      "views": 634169,
+      "like": 132022,
+      "coin": 202764,
+      "favorite": 131014,
+      "share": 4551,
+      "engagement": 1.2680042701551164
     },
     {
       "bvid": "BV1fMkrzTEaV",
       "title": "【BilibiliToy】假面骑士帝骑神主牌K-TOUCH模拟器更新！滑屏！BGM！变身！必杀！等玩法 无需下载点击即玩",
       "UP": "Gnehced",
       "mid": 39762870,
-      "views": 92228,
-      "like": 17203,
-      "coin": 28045,
-      "favorite": 14486,
-      "share": 214,
-      "engagement": 1.1111484581688857
+      "views": 118231,
+      "like": 22291,
+      "coin": 35569,
+      "favorite": 18493,
+      "share": 258,
+      "engagement": 1.1052346677267384
     },
     {
-      "bvid": "BV14pkxzrEUz",
-      "title": "【BilibiliToy】我把脆皮捏捏做成了游戏！！",
-      "UP": "魔魔园",
-      "mid": 1800675198,
-      "views": 61985,
-      "like": 6931,
-      "coin": 12552,
-      "favorite": 6792,
-      "share": 70,
-      "engagement": 0.7370976849237719
+      "bvid": "BV117kyzoE7D",
+      "title": "《离开》/ by Aza",
+      "UP": "阿萨Aza",
+      "mid": 480680646,
+      "views": 43139,
+      "like": 9553,
+      "coin": 10196,
+      "favorite": 5058,
+      "share": 2112,
+      "engagement": 0.9776072695240965
     },
     {
-      "bvid": "BV1aGkxzEESq",
-      "title": "羽生迷子 - 死んでしまったっ！ feat.flower",
-      "UP": "羽生迷子",
-      "mid": 86735192,
-      "views": 66924,
-      "like": 14858,
-      "coin": 5904,
-      "favorite": 8650,
-      "share": 1986,
-      "engagement": 0.6866296097065328
+      "bvid": "BV11RCAz5Eid",
+      "title": "【R.E.D组合】《R.E.D滴？PLAY ！》EP07 天津一日游",
+      "UP": "RED_OFFICIAL_",
+      "mid": 3546719514003582,
+      "views": 13678,
+      "like": 2695,
+      "coin": 3505,
+      "favorite": 1149,
+      "share": 399,
+      "engagement": 0.9067115075303407
+    },
+    {
+      "bvid": "BV1kmCMzsEr9",
+      "title": "童年变质！10万块一个魔将！三国杀真疯了！这游戏已经开始群魔乱舞了吗？",
+      "UP": "一叮当猫一",
+      "mid": 450882837,
+      "views": 21103,
+      "like": 3814,
+      "coin": 3083,
+      "favorite": 3136,
+      "share": 1117,
+      "engagement": 0.8230583329384448
+    },
+    {
+      "bvid": "BV11ckezZESf",
+      "title": "为了这3分49秒，我拍了五年《原神》【bilibilionly同人扶持计划】",
+      "UP": "Coser小烨清",
+      "mid": 348830160,
+      "views": 46462,
+      "like": 17767,
+      "coin": 5121,
+      "favorite": 4153,
+      "share": 386,
+      "engagement": 0.7899143385992854
+    },
+    {
+      "bvid": "BV1nJkbz3Evj",
+      "title": "完结撒花！妖精圆桌领域最后的惊天逆转是什么？ 精读《FGO》剧情P49",
+      "UP": "克罗斯ChrisWayne",
+      "mid": 247313634,
+      "views": 102181,
+      "like": 15947,
+      "coin": 22729,
+      "favorite": 7330,
+      "share": 1105,
+      "engagement": 0.7552284671318542
+    },
+    {
+      "bvid": "BV1ggkyzYELT",
+      "title": "【bilibilitoy】我做了一个三角洲摸金模拟器",
+      "UP": "被星星砸的白鸽",
+      "mid": 698332761,
+      "views": 115324,
+      "like": 15773,
+      "coin": 19677,
+      "favorite": 15385,
+      "share": 469,
+      "engagement": 0.7488987548125282
     },
     {
       "bvid": "BV1u91kzKEBj",
       "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
       "UP": "超绝可爱无邪酱",
       "mid": 282585016,
-      "views": 817142,
-      "like": 101942,
-      "coin": 142664,
-      "favorite": 84975,
-      "share": 1182,
-      "engagement": 0.683359807720078
-    },
-    {
-      "bvid": "BV1Z9kCzVEXC",
-      "title": "【星期日启程二周年纪念手书】若要由我来谈论爱的话【bilibilionly同人扶持计划】",
-      "UP": "一块威化饼_wafer",
-      "mid": 2931288,
-      "views": 37807,
-      "like": 12123,
-      "coin": 1987,
-      "favorite": 4664,
-      "share": 201,
-      "engagement": 0.6778109873832888
+      "views": 915191,
+      "like": 114291,
+      "coin": 160596,
+      "favorite": 95600,
+      "share": 1305,
+      "engagement": 0.6861824471613029
     }
   ]
 }
